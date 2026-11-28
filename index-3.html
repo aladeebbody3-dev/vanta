@@ -1,0 +1,1418 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VANTA — Automotive Detailing Studio | Ceramic Coating &amp; PPF</title>
+  <meta name="description" content="VANTA: مركز متخصص في العناية بالسيارات الفاخرة. تصحيح الطلاء، طلاء السيراميك، أفلام حماية الطلاء PPF، وتفصيل داخلي وخارجي.">
+  <meta name="theme-color" content="#080808">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VANTA — Automotive Detailing Studio">
+  <meta property="og:description" content="Precision detailing. Protection. Perfection.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=1200">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMDgwODA4Ii8+PHBhdGggZD0iTTEzIDE3aDEwbDkgMjMgOS0yM2gxMEwzNyA0OUgyN3oiIGZpbGw9IiNmNGYzZWYiLz48L3N2Zz4K" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=1800" imagesrcset="https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=1800 1800w, https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=2200 2200w" imagesizes="100vw" fetchpriority="high">
+  <style>
+:root {
+  --bg: #080808; --bg-2: #111111; --text: #f4f3ef; --muted: #858585;
+  --soft: #b9b7b1; --bronze: #a8865b; --line: rgba(244,243,239,.14);
+  --pad: max(clamp(20px, 5vw, 80px), calc((100vw - 1680px) / 2));
+  --display: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  --body: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  --arabic: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+
+  /* type scale */
+  --fs-hero: clamp(1.75rem, min(8.8vw, 15vh), 7.8rem);
+  --fs-section: clamp(1.85rem, 5.4vw + .6rem, 5.2rem);
+  --fs-sub: clamp(1.55rem, 2.7vw, 2.6rem);
+  --fs-lead: clamp(1.05rem, 1.25vw, 1.22rem);
+  --fs-body: 1rem;
+  --fs-ui: .875rem;
+  --fs-caption: .8125rem;
+
+  /* spacing */
+  --s-1: 8px; --s-2: 16px; --s-3: 24px; --s-4: 40px;
+  --s-5: clamp(44px, 5.5vw, 80px);
+  --s-section: clamp(80px, 9.5vw, 152px);
+
+  /* motion */
+  --ease: cubic-bezier(.22,.75,.12,1);
+  --ease-ui: cubic-bezier(.4,0,.15,1);
+  --t-fast: .18s; --t-ui: .45s; --t-reveal: 1.1s;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html.locked { overflow: hidden; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 var(--fs-body)/1.65 var(--body), var(--arabic); overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1, h2, h3, .logo, .intro__text, .quote__price, .footer__mark, .footer__book, .svc__num, .pick b { font-family: var(--display), var(--arabic); }
+h1, h2, h3 { text-wrap: balance; }
+.ar p, p.ar { text-wrap: pretty; }
+button, a, summary, label { -webkit-tap-highlight-color: transparent; }
+img, canvas { display: block; max-width: 100%; }
+figure, p, h1, h2, h3, dl, dd, ol, ul { margin: 0; }
+ul, ol { padding: 0; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; }
+::selection { background: var(--bronze); color: var(--bg); }
+[id] { scroll-margin-top: 72px; }
+.wrap { padding-inline: var(--pad); }
+.ar { font-family: var(--arabic); text-align: right; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-link { position: fixed; top: -80px; left: 16px; z-index: 200; background: var(--text); color: var(--bg); padding: 10px 16px; }
+.skip-link:focus { top: 16px; }
+.display { font-stretch: 125%; font-weight: 700; font-size: var(--fs-section); line-height: .96; letter-spacing: -.018em; text-transform: uppercase; }
+.note { color: var(--muted); font-size: var(--fs-caption); }
+
+/* media + fallback */
+.media { position: relative; overflow: hidden; background: var(--bg-2); }
+.media > img { width: 100%; height: 100%; object-fit: cover; }
+.js img.is-pending { opacity: 0; }
+img { transition: opacity .7s var(--ease-ui); }
+.is-broken { background: repeating-linear-gradient(115deg, #111 0 38px, #151515 38px 39px); }
+.is-broken img, img.is-missing { opacity: 0 !important; }
+.media.is-broken::after, .shot.is-broken::after { content: 'VANTA'; position: absolute; inset: 0; display: grid; place-items: center; font: 700 1.1rem var(--display); letter-spacing: .5em; color: #3d3d3d; pointer-events: none; }
+
+/* reveals: images wipe, headings rise from a mask, copy settles */
+.mask { display: block; overflow: hidden; padding-bottom: .06em; margin-bottom: -.06em; }
+.mask > span { display: block; }
+.js [data-reveal="lines"] .mask > span { translate: 0 108%; transition: translate var(--t-reveal) var(--ease) calc(var(--i, 0) * 110ms); }
+.js [data-reveal="lines"].is-in .mask > span { translate: 0 0; }
+.js [data-reveal="rise"], .js [data-reveal="stagger"] > * { opacity: 0; translate: 0 22px; transition: opacity .9s var(--ease-ui) .12s, translate var(--t-reveal) var(--ease) .12s; }
+.js [data-reveal="rise"].is-in, .js [data-reveal="stagger"].is-in > * { opacity: 1; translate: 0 0; }
+.js [data-reveal="stagger"] > :nth-child(2) { transition-delay: .19s; }
+.js [data-reveal="stagger"] > :nth-child(3) { transition-delay: .26s; }
+.js [data-reveal="stagger"] > :nth-child(4) { transition-delay: .33s; }
+.js .reveal-mask img { clip-path: inset(0 0 100% 0); scale: 1.12; transition: clip-path 1.25s var(--ease), scale 1.8s var(--ease), opacity .7s var(--ease-ui), filter .8s var(--ease-ui); }
+.js .svc--ceramic .reveal-mask img, .js .svc--exterior .reveal-mask img { clip-path: inset(100% 0 0 0); }
+.js .svc--interior .reveal-mask img { clip-path: inset(0 0 0 100%); }
+.js .svc--wash .reveal-mask img { clip-path: inset(0 100% 0 0); }
+.js .reveal-mask.is-in img { clip-path: inset(0); scale: 1; }
+
+/* buttons
+   book: solid, bronze wipe, arrow leaves up-right.
+   explore: outlined or solid, wipe rises, arrow travels the way it leads.
+   service: quiet, a rule draws along the base. */
+.btn { --fill: var(--bronze); position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: space-between; gap: 22px; min-height: 54px; padding: 0 24px 0 28px; border: 1px solid rgba(244,243,239,.34); border-radius: 999px; background: transparent; color: var(--text); font: 600 var(--fs-ui)/1 var(--body), var(--arabic); letter-spacing: .01em; text-decoration: none; overflow: hidden; transition: color var(--t-ui) var(--ease-ui), border-color var(--t-ui) var(--ease-ui), background-color var(--t-ui) var(--ease-ui), translate var(--t-ui) var(--ease), scale var(--t-fast) var(--ease-ui); }
+.btn::before { content: ''; position: absolute; inset: -1px; z-index: -1; background: var(--fill); transition: transform .55s var(--ease); }
+.btn::after { content: ''; position: absolute; z-index: -1; pointer-events: none; }
+.btn--solid { background: var(--text); border-color: var(--text); color: var(--bg); }
+.btn--book::before { transform: scaleX(0); transform-origin: right; }
+.btn--explore::before { transform: translateY(102%); }
+/* booking is the one action that carries the bronze at rest */
+.btn--book.btn--line { --fill: var(--text); background: var(--bronze); border-color: var(--bronze); color: var(--bg); }
+.btn--explore.btn--line { --fill: var(--text); }
+.btn--service { min-height: 50px; gap: 28px; border-color: var(--line); }
+.btn--service::before { display: none; }
+.btn--service::after { inset: 0; border-radius: inherit; background: rgba(168,134,91,.22); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease); }
+.btn__label { display: grid; overflow: hidden; height: 1.6em; line-height: 1.6em; }
+.btn__label > span { grid-area: 1 / 1; white-space: nowrap; transition: translate .5s var(--ease); }
+.btn__label > span + span { translate: 0 105%; }
+.btn__icon { position: relative; flex: none; width: 16px; height: 16px; overflow: hidden; }
+.btn__icon i { position: absolute; inset: 0; background: currentColor; transition: translate .5s var(--ease); -webkit-mask: var(--arrow) center / contain no-repeat; mask: var(--arrow) center / contain no-repeat; --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.4'%3E%3Cpath d='M1.5 8h12M9 3.5 13.5 8 9 12.5'/%3E%3C/svg%3E"); }
+.btn__icon { --x: 100%; --y: 0%; --r: 0deg; }
+.btn__icon--down { --x: 0%; --y: 100%; --r: 90deg; }
+.btn__icon--up { --x: 100%; --y: -100%; --r: -45deg; }
+.btn__icon--left { --x: -100%; --r: 180deg; }
+.btn__icon i { rotate: var(--r); }
+.btn__icon i + i { translate: calc(var(--x) * -1.2) calc(var(--y) * -1.2); }
+.btn:focus-visible::before, .btn:active::before { transform: none; }
+.btn:focus-visible::after, .btn:active::after { transform: none; }
+.btn:focus-visible { color: var(--bg); border-color: var(--fill); }
+.btn--service:focus-visible { color: var(--text); border-color: rgba(244,243,239,.5); }
+.btn:active { scale: .975; transition-duration: var(--t-fast); }
+@media (hover: hover) {
+  .btn:hover { color: var(--bg); border-color: var(--fill); translate: 0 -2px; }
+  .btn:hover::before, .btn:hover::after { transform: none; }
+  .btn--service:hover { color: var(--text); border-color: rgba(244,243,239,.5); }
+  .btn:hover .btn__label > span, .footer__book:hover .btn__label > span { translate: 0 -105%; }
+  .btn:hover .btn__label > span + span { translate: 0 0; }
+  .btn:hover .btn__icon i, .footer__book:hover .btn__icon i { translate: calc(var(--x) * 1.2) calc(var(--y) * 1.2); }
+  .btn:hover .btn__icon i + i, .footer__book:hover .btn__icon i + i { translate: 0 0; }
+}
+.ripple { position: absolute; z-index: -1; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: currentColor; opacity: .22; pointer-events: none; animation: ripple .6s var(--ease) forwards; }
+@keyframes ripple { to { scale: 22; opacity: 0; } }
+.textbtn { position: relative; background: none; border: 0; padding: 10px 0; min-height: 44px; font-size: var(--fs-ui); font-weight: 500; color: var(--soft); transition: color var(--t-ui) var(--ease-ui), scale var(--t-fast); }
+.textbtn::after { content: ''; position: absolute; inset: auto 0 8px; height: 1px; background: var(--bronze); transform: scaleX(0); transform-origin: right; transition: transform .5s var(--ease); }
+.textbtn:hover, .textbtn:focus-visible { color: var(--text); }
+.textbtn:hover::after, .textbtn:focus-visible::after, .textbtn[aria-pressed=true]::after { transform: scaleX(1); transform-origin: left; }
+.textbtn:active { scale: .96; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+
+/* intro */
+.intro { position: fixed; inset: 0; z-index: 100; background: #000; overflow: hidden; transition: clip-path .9s var(--ease); clip-path: inset(0); }
+.intro.is-leaving { clip-path: inset(0 0 100% 0); pointer-events: none; }
+.intro-seen .intro, .no-js .intro { display: none; }
+.intro:focus { outline: 0; }
+.intro__car { position: absolute; inset: 0; background: #000; opacity: 0; }
+.intro__car::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.85), transparent 60%); }
+.intro.is-playing .intro__car { animation: reveal-car 4.2s .4s forwards ease-in-out; }
+@keyframes reveal-car {
+  0% { opacity: 0; -webkit-mask-position: 100% 0; mask-position: 100% 0; }
+  15% { opacity: .55; }
+  100% { opacity: 1; -webkit-mask-position: 0 0; mask-position: 0 0; }
+}
+.intro__car { -webkit-mask-image: linear-gradient(105deg, #000 30%, rgba(0,0,0,.85) 40%, rgba(0,0,0,.06) 62%); mask-image: linear-gradient(105deg, #000 30%, rgba(0,0,0,.85) 40%, rgba(0,0,0,.06) 62%); -webkit-mask-size: 340% 100%; mask-size: 340% 100%; }
+.intro__beam { position: absolute; top: -20%; bottom: -20%; width: 18vw; left: -30vw; transform: skewX(-15deg); background: linear-gradient(90deg, transparent, rgba(244,243,239,.13), transparent); mix-blend-mode: screen; pointer-events: none; }
+.is-playing .intro__beam { animation: beam 3.6s .5s forwards cubic-bezier(.4,0,.3,1); }
+@keyframes beam { to { left: 120vw; } }
+.intro__text { position: absolute; inset: auto var(--pad) clamp(90px, 14vh, 150px); min-height: 220px; }
+.intro__line { position: absolute; bottom: 0; left: 0; font-size: clamp(1.7rem, 4.6vw, 4.2rem); line-height: 1.1; font-weight: 300; font-stretch: 115%; text-transform: uppercase; opacity: 0; }
+.is-playing .intro__line--1 { animation: line 1.7s .9s both; }
+.is-playing .intro__line--2 { animation: line 1.7s 2.6s both; }
+@keyframes line { 0% { opacity: 0; transform: translateY(18px); } 22%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-10px); } }
+.intro__brand { position: absolute; bottom: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between; opacity: 0; visibility: hidden; }
+.is-playing .intro__brand { animation: brand 1s 4.2s forwards; }
+@keyframes brand { from { opacity: 0; visibility: visible; transform: translateY(20px); } to { opacity: 1; visibility: visible; transform: none; } }
+.intro__logo { font-size: clamp(3.6rem, 15vw, 13rem); line-height: .85; font-weight: 800; font-stretch: 125%; letter-spacing: .04em; }
+.intro__tools { position: absolute; inset: auto var(--pad) max(20px, env(safe-area-inset-bottom)); display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 6px; }
+
+/* nav */
+.nav { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; height: 92px; padding-inline: var(--pad); border-bottom: 1px solid transparent; transition: height .55s var(--ease), background-color .55s var(--ease-ui), border-color .55s var(--ease-ui), translate .55s var(--ease); }
+.nav::before { content: ''; position: absolute; inset: 0 0 -40px; z-index: -1; background: linear-gradient(rgba(8,8,8,.75), transparent); transition: opacity .5s; pointer-events: none; }
+.nav.is-solid { height: 70px; background: rgba(8,8,8,.9); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border-color: var(--line); }
+.nav.is-solid::before { opacity: 0; }
+.logo { position: relative; z-index: 2; display: flex; align-items: center; min-height: 44px; font-weight: 800; font-stretch: 125%; font-size: 1.3rem; letter-spacing: .24em; text-decoration: none; transition: letter-spacing .6s var(--ease); }
+.logo:hover { letter-spacing: .3em; }
+.menu { display: flex; align-items: center; gap: clamp(18px, 2.8vw, 48px); }
+.menu ul { position: relative; display: flex; gap: clamp(18px, 2.4vw, 40px); list-style: none; }
+.menu ul a { display: block; padding: 12px 0; font-size: var(--fs-caption); font-weight: 500; letter-spacing: .02em; color: var(--soft); text-decoration: none; transition: color var(--t-ui) var(--ease-ui); }
+.menu ul a:hover, .menu ul a[aria-current] { color: var(--text); }
+.menu__ink { position: absolute; left: 0; bottom: 4px; width: 1px; height: 1px; background: var(--bronze); transform-origin: left; opacity: 0; transition: transform .6s var(--ease), opacity .4s; pointer-events: none; }
+.menu__cta { min-height: 44px; gap: 14px; padding-inline: 22px 18px; font-size: var(--fs-caption); }
+.menu__meta, .burger { display: none; }
+
+/* hero */
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 620px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; }
+.hero__media { position: absolute; inset: 0; }
+.hero__media img { scale: 1.14; transition: scale 2.6s var(--ease), opacity .7s var(--ease-ui); }
+.ready .hero__media img { scale: 1.06; }
+.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, var(--bg) 2%, rgba(8,8,8,.55) 38%, rgba(8,8,8,.1) 70%); pointer-events: none; }
+.hero__content, .hero__spec { position: relative; z-index: 1; margin-inline: var(--pad); }
+.hero__title { font-size: var(--fs-hero); line-height: .92; font-weight: 800; font-stretch: 125%; letter-spacing: -.022em; text-transform: uppercase; }
+.line { display: block; overflow: hidden; padding-bottom: .03em; }
+.line > span { display: block; }
+.js .line > span { transform: translateY(105%); transition: transform 1.3s var(--ease) .35s; }
+.js .ready .line > span, .js.ready .line > span { transform: none; }
+.js .line:nth-child(2) > span { transition-delay: .48s; }
+.js .hero__foot, .js .hero__spec { opacity: 0; translate: 0 18px; transition: opacity 1s var(--ease-ui) .8s, translate 1.2s var(--ease) .8s; }
+.js.ready .hero__foot, .js.ready .hero__spec { opacity: 1; translate: 0 0; }
+.js.ready .hero__spec { transition-delay: 1s; }
+.hero__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3); margin-top: clamp(22px, 4vh, 40px); font-size: var(--fs-lead); color: var(--soft); }
+.hero__spec { display: flex; justify-content: space-between; margin-block: clamp(20px, 3.5vh, 36px) 0; padding-block: 18px; border-top: 1px solid var(--line); font-size: var(--fs-caption); font-variant-numeric: tabular-nums; color: var(--soft); }
+
+.chapter { position: fixed; z-index: 40; right: 14px; top: 50%; display: flex; gap: 8px; writing-mode: vertical-rl; font-size: .75rem; font-variant-numeric: tabular-nums; transform: translateY(-50%); opacity: 0; transition: opacity .4s; pointer-events: none; mix-blend-mode: difference; }
+.chapter.is-visible { opacity: 1; }
+.chapter b { color: #fff; }
+.chapter span, .chapter em { color: #aaa; font-style: normal; }
+
+/* studio + before/after */
+.studio { padding-block: var(--s-section); }
+.studio__intro { display: grid; grid-template-columns: 8fr 4fr; gap: 40px; align-items: end; }
+.studio__intro .ar { max-width: 46ch; justify-self: end; color: var(--soft); font-size: var(--fs-lead); line-height: 1.95; }
+.ba-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin: var(--s-5) 0 var(--s-3); }
+.ba-head h3 { font-size: var(--fs-sub); font-stretch: 125%; font-weight: 400; text-transform: uppercase; line-height: 1.2; }
+.ba-head p { color: var(--muted); }
+.ba { aspect-ratio: 16 / 8.4; user-select: none; }
+.ba__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ba__before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.ba__before img { filter: saturate(.35) contrast(.72) brightness(1.12) sepia(.18) blur(.6px); }
+.ba__swirls { position: absolute; inset: 0; width: 100%; height: 100%; mix-blend-mode: screen; }
+.has-real-before .ba__before img { filter: none; }
+.has-real-before .ba__swirls { display: none; }
+.ba__tag { position: absolute; bottom: 18px; z-index: 2; padding: 5px 12px; background: rgba(8,8,8,.78); font-size: .8rem; font-weight: 600; text-transform: uppercase; }
+.ba__tag--before { left: 18px; } .ba__tag--after { right: 18px; }
+.ba__bar { position: absolute; z-index: 2; top: 0; bottom: 0; left: var(--pos); width: 1px; background: var(--text); box-shadow: 0 0 24px 3px rgba(244,243,239,.45); pointer-events: none; }
+.ba__bar span { position: absolute; top: 50%; left: 50%; width: 46px; height: 46px; translate: -50% -50%; background: var(--text); border-radius: 50%; }
+.ba__bar span::before, .ba__bar span::after { content: ''; position: absolute; top: 18px; border: 5px solid transparent; }
+.ba__bar span::before { left: 6px; border-right-color: var(--bg); }
+.ba__bar span::after { right: 6px; border-left-color: var(--bg); }
+.ba__range { position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; -webkit-appearance: none; appearance: none; }
+.ba__range::-webkit-slider-thumb { -webkit-appearance: none; width: 46px; height: 600px; }
+.ba__range::-moz-range-thumb { width: 46px; height: 600px; border: 0; }
+.ba:focus-within { outline: 2px solid var(--bronze); outline-offset: 4px; }
+.studio > .note { margin-top: 14px; }
+
+/* services */
+.section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; padding-bottom: var(--s-5); }
+.section-head p { color: var(--soft); max-width: 34ch; }
+.services { padding-top: var(--s-section); background: var(--bg-2); }
+.svc { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; padding: 0 var(--pad) var(--s-section); align-items: end; }
+.svc__media { aspect-ratio: 4 / 3; }
+@media (hover: hover) { .svc__media.is-in:hover img { scale: 1.035; filter: brightness(1.07); } }
+.svc__body { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.svc__body .ar { align-self: stretch; }
+.svc__num { font-size: clamp(3rem, 6vw, 6rem); font-weight: 300; font-stretch: 62%; line-height: 1; color: var(--bronze); }
+.svc__title { font-size: var(--fs-sub); line-height: 1.04; letter-spacing: -.008em; font-weight: 700; font-stretch: 118%; text-transform: uppercase; }
+.svc__name { font-size: 1.15rem; font-weight: 500; }
+.svc__desc { color: var(--soft); margin-top: 4px; }
+.svc__more { margin-top: var(--s-2); border-block: 1px solid var(--line); overflow: hidden; }
+.svc__more summary { display: flex; justify-content: space-between; align-items: center; min-height: 54px; cursor: pointer; list-style: none; font-weight: 500; transition: color var(--t-ui) var(--ease-ui); }
+.svc__more summary::-webkit-details-marker { display: none; }
+.svc__more summary span { transition: translate var(--t-ui) var(--ease); }
+.svc__more summary i { position: relative; width: 32px; height: 32px; border: 1px solid var(--line); transition: border-color var(--t-ui), background-color var(--t-ui), rotate .55s var(--ease); }
+.svc__more summary i::before, .svc__more summary i::after { content: ''; position: absolute; left: 10px; top: 15px; width: 10px; height: 1px; background: var(--bronze); transition: rotate .55s var(--ease); }
+.svc__more summary i::after { rotate: 90deg; }
+.svc__more.is-expanded summary i { rotate: 180deg; }
+.svc__more.is-expanded summary i::after { rotate: 0deg; }
+.svc__more summary:hover i, .svc__more summary:focus-visible i { border-color: var(--bronze); background: rgba(168,134,91,.12); }
+.svc__more summary:hover span { translate: -6px 0; }
+.svc__more ul { padding: 0 18px 12px 0; color: var(--soft); line-height: 2; }
+.svc__more li::marker { color: var(--bronze); }
+.svc__dur { padding-bottom: 16px; font-size: var(--fs-caption); color: var(--muted); }
+/* six distinct compositions */
+.svc--correction .svc__media { grid-column: 1 / 9; }
+.svc--correction .svc__body { grid-column: 9 / 13; }
+.svc--ceramic { align-items: start; }
+.svc--ceramic .svc__media { grid-column: 7 / 13; grid-row: 1; aspect-ratio: 4 / 5; }
+.svc--ceramic .svc__body { grid-column: 2 / 6; grid-row: 1; padding-top: 12vw; }
+.svc--ppf { padding-inline: 0; }
+.svc--ppf .svc__media { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
+.svc--ppf .svc__body { grid-column: 6 / 12; position: relative; margin-top: -4vw; padding: 36px 40px; background: var(--bg); }
+.svc--interior { align-items: center; }
+.svc--interior .svc__body { grid-column: 1 / 5; grid-row: 1; }
+.svc--interior .svc__media { grid-column: 6 / 13; grid-row: 1; aspect-ratio: 1; }
+.svc--exterior { align-items: start; }
+.svc--exterior .svc__media { grid-column: 1 / 6; aspect-ratio: 3 / 4; }
+.svc--exterior .svc__body { grid-column: 7 / 11; padding-top: 4vw; }
+.svc--wash .svc__media { grid-column: 3 / 13; aspect-ratio: 16 / 8; }
+.svc--wash .svc__body { grid-column: 3 / 13; display: grid; grid-template-columns: auto 1fr 1fr auto; gap: 32px; align-items: start; padding-top: 30px; }
+
+/* estimator */
+.estimate { padding-block: var(--s-section); }
+.estimate__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-4) clamp(30px, 6vw, 100px); }
+.estimate__head { margin-bottom: var(--s-2); }
+.estimate__head { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; }
+.estimate__head p { color: var(--soft); }
+.pick { grid-column: 1; border: 0; padding: 0; margin: 0; min-width: 0; }
+.pick legend { width: 100%; margin-bottom: 14px; font-family: var(--arabic); color: var(--muted); text-align: right; }
+.pick label { position: relative; display: block; cursor: pointer; }
+.pick input { position: absolute; opacity: 0; }
+.pick span { display: flex; transition: background-color var(--t-ui) var(--ease-ui), color var(--t-ui) var(--ease-ui), padding .55s var(--ease), box-shadow .55s var(--ease), scale var(--t-fast); }
+.pick label:active span { scale: .985; }
+@media (hover: hover) { .pick--car input:not(:checked) + span:hover { background: var(--bg-2); } }
+.pick b { font-stretch: 118%; text-transform: uppercase; }
+.pick--car > div { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); }
+.pick--car span { justify-content: center; align-items: center; min-height: 78px; padding: 8px; text-align: center; font-size: .85rem; }
+.pick--car label + label { border-left: 1px solid var(--line); }
+.pick--car input:checked + span { background: var(--text); color: var(--bg); }
+.pick--svc span { box-shadow: inset 0 0 var(--bronze); justify-content: space-between; align-items: center; gap: 16px; min-height: 66px; border-top: 1px solid var(--line); color: var(--muted); }
+.pick--svc b { font-size: clamp(.95rem, 1.8vw, 1.4rem); font-weight: 600; }
+.pick--svc small { font: 400 .9rem var(--arabic); }
+.pick--svc label:hover span { color: var(--text); }
+.pick--svc input:checked + span { color: var(--text); padding-inline: 18px; background: var(--bg-2); box-shadow: inset 3px 0 var(--bronze); }
+.pick input:focus-visible + span { outline: 2px solid var(--bronze); outline-offset: -2px; }
+.quote { grid-column: 2; grid-row: 2 / span 2; align-self: start; position: sticky; top: 100px; display: flex; flex-direction: column; gap: 22px; padding: clamp(26px, 3.5vw, 54px); background: var(--bg-2); border-top: 2px solid var(--bronze); }
+.quote__sel { color: var(--soft); min-height: 1.6em; }
+.quote__price { font-size: clamp(3.4rem, 7vw, 6.8rem); line-height: 1; font-weight: 300; font-stretch: 75%; font-variant-numeric: tabular-nums; }
+.quote__price small { font-size: 1.1rem; color: var(--bronze); font-stretch: 100%; }
+
+/* craft */
+.craft { padding-block: var(--s-section) var(--s-5); border-top: 1px solid var(--line); }
+.craft__grid { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(30px, 7vw, 120px); margin-top: var(--s-5); }
+.craft__stage { position: sticky; top: 96px; height: calc(100vh - 130px); min-height: 420px; }
+.craft__stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(100% 0 0 0); transition: clip-path .9s var(--ease); }
+.craft__stage img.is-active, .craft__stage img.is-past { clip-path: inset(0); }
+.craft__stage::before { content: 'VANTA'; position: absolute; inset: 0; display: grid; place-items: center; letter-spacing: .5em; color: #3d3d3d; }
+.steps { list-style: none; }
+.step { position: relative; min-height: 62vh; display: flex; flex-direction: column; justify-content: center; gap: 14px; padding-left: 34px; border-left: 1px solid var(--line); }
+.step::before { content: ''; position: absolute; left: -1px; top: 0; bottom: 0; width: 1px; background: var(--bronze); transform: scaleY(0); transform-origin: top; transition: transform .7s var(--ease); }
+.step.is-active::before { transform: scaleY(1); }
+.step__num { font-size: .9rem; color: var(--bronze); }
+.step h3 { font-size: clamp(1.7rem, 3.2vw, 3.1rem); line-height: 1; font-stretch: 122%; text-transform: uppercase; color: var(--muted); transition: color .4s; }
+.step.is-active h3 { color: var(--text); }
+.step p { font-size: var(--fs-lead); color: var(--soft); text-align: left; }
+.step__media { display: none; }
+
+/* gallery */
+.gallery { padding-top: var(--s-section); background: var(--bg-2); padding-bottom: var(--pad); }
+.gallery__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: clamp(60px, 7.4vw, 140px); gap: 10px; padding-inline: 10px; }
+.shot { position: relative; overflow: hidden; border: 0; padding: 0; background-color: var(--bg); text-align: left; }
+.shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (hover: hover) { .js .shot.is-in:hover img { scale: 1.045; filter: brightness(1.08); } }
+.shot::before { content: ''; position: absolute; inset: 12px; z-index: 1; border: 1px solid rgba(244,243,239,.45); opacity: 0; scale: 1.03; transition: opacity .5s var(--ease-ui), scale .7s var(--ease); pointer-events: none; }
+.shot:hover::before, .shot:focus-visible::before { opacity: 1; scale: 1; }
+.shot__cap { z-index: 2; }
+.shot__cap { position: absolute; left: 0; bottom: 0; padding: 8px 14px; background: var(--bg); font-size: .78rem; translate: 0 101%; transition: translate .4s var(--ease); }
+.shot:hover .shot__cap, .shot:focus-visible .shot__cap { translate: 0; }
+.shot:focus-visible { outline-offset: -4px; z-index: 1; }
+.shot--1 { grid-column: 1 / 9; grid-row: span 5; }
+.shot--2 { grid-column: 9 / 13; grid-row: span 5; }
+.shot--3 { grid-column: 1 / 6; grid-row: span 3; }
+.shot--4 { grid-column: 6 / 9; grid-row: span 5; }
+.shot--5 { grid-column: 9 / 13; grid-row: span 3; }
+.shot--6 { grid-column: 1 / 6; grid-row: span 4; }
+.shot--7 { grid-column: 9 / 13; grid-row: span 4; }
+.shot--8 { grid-column: 6 / 9; grid-row: span 2; }
+.shot--9 { grid-column: 1 / 5; grid-row: span 3; }
+.shot--10 { grid-column: 5 / 13; grid-row: span 3; }
+
+.lightbox { width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: 0; padding: 70px var(--pad); border: 0; background: rgba(4,4,4,.98); color: var(--text); touch-action: pan-y pinch-zoom; }
+.lightbox[open] { display: grid; grid-template-rows: minmax(0,1fr) auto; grid-template-columns: 1fr 1fr; gap: 14px; animation: fade .45s var(--ease-ui); }
+.lightbox.is-closing { animation: fade .3s var(--ease-ui) reverse forwards; }
+@keyframes fade { from { opacity: 0; } }
+.lightbox figure { grid-column: 1 / -1; display: grid; grid-template-rows: minmax(0,1fr) auto; min-height: 0; }
+.lightbox img { width: 100%; height: 100%; min-height: 0; object-fit: contain; opacity: 0; scale: .975; transition: opacity .45s var(--ease-ui), scale .8s var(--ease); }
+.lightbox img.is-loaded { opacity: 1; scale: 1; }
+.lightbox figcaption { display: flex; justify-content: space-between; gap: 16px; padding-top: 14px; font-size: .85rem; color: var(--soft); }
+.lightbox__close { position: absolute; top: 14px; right: var(--pad); }
+.lightbox__prev { justify-self: start; } .lightbox__next { justify-self: end; }
+
+/* voices */
+.voices { padding-block: var(--s-section); }
+.voices__stage { display: grid; padding-bottom: var(--s-4); }
+.voice { grid-area: 1 / 1; opacity: 0; translate: 0 18px; visibility: hidden; transition: opacity .45s var(--ease-ui), translate .7s var(--ease), visibility 0s .45s; }
+.voice.is-active { opacity: 1; translate: 0 0; visibility: visible; transition: opacity .7s var(--ease-ui) .25s, translate .9s var(--ease) .25s; }
+.voice blockquote { margin: 0; }
+.voice blockquote p { max-width: 22ch; font-size: clamp(1.85rem, 4.2vw, 4rem); font-weight: 300; line-height: 1.55; }
+.voice blockquote p::before { content: '«'; color: var(--bronze); }
+.voice blockquote p::after { content: '»'; color: var(--bronze); }
+.voice figcaption { margin-top: 30px; color: var(--soft); }
+.voices__nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 18px; border-top: 1px solid var(--line); }
+.voices__btns { display: flex; align-items: center; gap: 24px; font-size: .85rem; }
+
+/* booking */
+.booking { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); background: var(--bg-2); }
+.booking__media { min-height: 100%; }
+.booking__media > img { position: absolute; inset: 0; }
+.booking__panel { padding: var(--s-section) var(--pad); }
+.booking .display { font-size: clamp(2.2rem, 4.4vw, 4.4rem); }
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-2) 28px; margin-top: var(--s-4); }
+.form__lead, .field--wide { grid-column: 1 / -1; }
+.form__lead { color: var(--soft); margin-bottom: var(--s-1); }
+.field { min-width: 0; }
+.field label { display: block; font-size: var(--fs-ui); color: var(--soft); transition: color var(--t-ui); }
+.field:focus-within label { color: var(--text); }
+.control { position: relative; }
+.control::after { content: ''; position: absolute; inset: auto 0 0; height: 2px; background: var(--bronze); transform: scaleX(0); transform-origin: right; transition: transform .6s var(--ease), background-color .3s; }
+.control:focus-within::after { transform: scaleX(1); }
+.field input, .field select, .field textarea { display: block; width: 100%; min-height: 54px; padding: 10px 8px; background: transparent; border: 0; border-bottom: 1px solid #55534f; border-radius: 0; color-scheme: dark; text-align: right; font-family: var(--body), var(--arabic); font-size: 1rem; transition: border-color .3s, background-color var(--t-ui); }
+.field select { cursor: pointer; }
+.field select option { background: var(--bg-2); }
+.field input[type=date] { -webkit-appearance: none; appearance: none; }
+@media (hover: hover) { .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--soft); } }
+.field input:focus, .field select:focus, .field textarea:focus { background-color: rgba(244,243,239,.035); outline: 0; }
+.field textarea { resize: vertical; }
+.field [aria-invalid=true] { border-color: #e07a6a; }
+.field.is-invalid .control::after { background: #e07a6a; transform: scaleX(1); }
+.field.is-valid .control::after { background: #8d9f86; transform: scaleX(1); }
+.field.is-valid:focus-within .control::after { background: var(--bronze); }
+.err { min-height: 1.7em; padding-top: 3px; color: #ee9283; font-size: var(--fs-caption); }
+.err:not(:empty) { animation: settle .4s var(--ease); }
+@keyframes settle { from { opacity: 0; translate: 0 -5px; } }
+.form__send { grid-column: 1 / -1; min-height: 62px; font-size: 1rem; }
+.form__send .btn__icon { order: 1; }
+.form__send.is-busy { pointer-events: none; }
+.form__send.is-busy .btn__icon i { -webkit-mask: none; mask: none; background: none; border: 1.5px solid currentColor; border-top-color: transparent; border-radius: 50%; animation: spin .7s linear infinite; translate: none; }
+.form__send.is-busy .btn__icon i + i { display: none; }
+@keyframes spin { to { rotate: 360deg; } }
+.form__status { color: #ee9283; min-height: 1.6em; }
+.form.is-done > :not(.done) { display: none; }
+.done { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-2); padding-top: var(--s-2); border-top: 1px solid var(--line); animation: settle .6s var(--ease); }
+.done__mark { width: 52px; fill: none; stroke: var(--bronze); stroke-width: 1.6; }
+.done__mark circle, .done__mark path { stroke-dasharray: 1; animation: draw .8s var(--ease) both; }
+.done__mark path { animation-delay: .45s; }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+.done h3 { font-size: var(--fs-sub); font-weight: 500; }
+.done h3:focus { outline: 0; }
+.done pre { align-self: stretch; margin: 0; padding: var(--s-3); max-height: 280px; overflow: auto; background: var(--bg); border-inline-start: 2px solid var(--bronze); color: var(--soft); font: var(--fs-ui)/1.9 var(--arabic); white-space: pre-wrap; overflow-wrap: anywhere; }
+.done .actions { gap: var(--s-3); }
+
+/* footer */
+.footer { padding-top: var(--s-section); padding-bottom: 24px; }
+.footer__cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 24px; }
+.footer h2 { margin-bottom: 14px; font-family: var(--body); font-size: var(--fs-caption); font-weight: 500; color: var(--muted); }
+.footer__cols a { display: block; width: fit-content; padding: 6px 0; text-underline-offset: 5px; text-decoration-color: var(--line); transition: text-decoration-color .3s; }
+.footer__cols a:hover { text-decoration-color: var(--bronze); }
+.footer__cols p { text-align: left; }
+.footer__book { display: flex; justify-content: space-between; align-items: center; gap: var(--s-2); margin-top: var(--s-5); padding-block: 28px; border-block: 1px solid var(--line); font-size: clamp(1.5rem, 4.6vw, 4.4rem); font-stretch: 125%; font-weight: 400; line-height: 1.15; text-transform: uppercase; text-decoration: none; transition: color .5s var(--ease-ui), border-color .5s; }
+.footer__book .btn__icon { --x: 100%; --y: -100%; }
+.footer__book .btn__icon { width: clamp(24px, 3vw, 44px); height: clamp(24px, 3vw, 44px); }
+.footer__book:hover, .footer__book:focus-visible { color: var(--bronze); border-color: var(--bronze); }
+.footer__mark { margin-top: 30px; font-size: min(16.4vw, 17.5rem); line-height: 1; font-weight: 800; font-stretch: 125%; text-align: center; white-space: nowrap; overflow: hidden; }
+.footer__base { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; font-size: var(--fs-caption); color: var(--muted); }
+
+@media (max-width: 1100px) {
+  .menu__cta .btn__icon { display: none; }
+  .menu ul { gap: 18px; }
+  .svc--wash .svc__body { grid-template-columns: 1fr 1fr; }
+  .svc--wash .svc__media, .svc--wash .svc__body { grid-column: 1 / -1; }
+}
+
+@media (max-width: 900px) {
+  .nav.is-hidden { translate: 0 -100%; }
+  .burger { display: flex; position: relative; z-index: 2; align-items: center; justify-content: flex-end; gap: 12px; min-width: 88px; min-height: 48px; padding: 0; border: 0; background: none; font-size: var(--fs-ui); }
+  .burger i, .burger i::before { display: block; width: 28px; height: 1px; background: var(--text); transition: rotate .5s var(--ease), translate .5s var(--ease); }
+  .burger i { position: relative; translate: 0 -4px; }
+  .burger i::before { content: ''; position: absolute; translate: 0 8px; }
+  .is-open .burger i { translate: 0; rotate: 45deg; }
+  .is-open .burger i::before { translate: 0; rotate: -90deg; }
+  .menu { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100dvh; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; padding: 100px var(--pad) max(28px, env(safe-area-inset-bottom)); background: var(--bg); overflow-y: auto; overscroll-behavior: contain; visibility: hidden; clip-path: inset(0 0 100% 0); transition: clip-path .6s var(--ease-ui) .08s, visibility 0s .7s; }
+  .no-js .nav .menu { display: none; }
+  .is-open .menu { visibility: visible; clip-path: inset(0); transition: clip-path .75s var(--ease); }
+  .nav.is-open { height: 70px; background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .menu ul { flex-direction: column; gap: 0; }
+  .menu__ink { display: none; }
+  .menu ul a { display: flex; align-items: center; justify-content: space-between; padding: clamp(11px, 2vh, 18px) 0; border-bottom: 1px solid var(--line); font-family: var(--display); font-size: clamp(1.45rem, 6.4vw, 2.3rem); font-weight: 600; font-stretch: 122%; letter-spacing: 0; text-transform: uppercase; }
+  .menu ul a::after { content: ''; width: 0; height: 2px; background: var(--bronze); transition: width .6s var(--ease); }
+  .menu ul a[aria-current]::after { width: 40px; }
+  .menu ul li, .menu__cta, .menu__meta { opacity: 0; translate: 0 26px; transition: opacity .25s, translate .3s; }
+  .is-open .menu ul li, .is-open .menu__cta, .is-open .menu__meta { opacity: 1; translate: 0 0; transition: opacity .6s var(--ease-ui) var(--d), translate .8s var(--ease) var(--d), color .3s, border-color .3s, scale .18s; }
+  .menu ul li:nth-child(1) { --d: .16s; } .menu ul li:nth-child(2) { --d: .21s; } .menu ul li:nth-child(3) { --d: .26s; } .menu ul li:nth-child(4) { --d: .31s; } .menu ul li:nth-child(5) { --d: .36s; }
+  .menu__cta { --d: .42s; display: flex; min-height: 58px; flex-shrink: 0; margin-top: auto; font-size: var(--fs-ui); }
+  .menu__cta .btn__icon { display: block; }
+  .menu__meta { --d: .47s; display: block; margin-top: var(--s-2); color: var(--muted); font-size: var(--fs-caption); text-align: center; }
+
+  .studio__intro, .estimate__grid, .booking, .craft__grid { grid-template-columns: minmax(0, 1fr); }
+  .ba { aspect-ratio: 4 / 5; margin-inline: calc(var(--pad) * -1); }
+  .ba:focus-within { outline-offset: -3px; }
+
+  .svc, .svc--ppf { display: flex; flex-direction: column; align-items: stretch; padding: 0 0 var(--s-section); }
+  .svc .svc__media { order: 0; width: 100%; }
+  .svc .svc__body { order: 1; display: flex; padding: 24px var(--pad) 0; margin: 0; background: none; gap: 16px; }
+  .svc--ceramic .svc__media { width: 82%; align-self: flex-end; }
+  .svc--ppf .svc__media { aspect-ratio: 4 / 3; }
+  .svc--interior .svc__media { aspect-ratio: 1; }
+  .svc--exterior .svc__media { width: 82%; }
+  .svc--wash .svc__media { aspect-ratio: 4 / 3; }
+  .svc__num { font-size: 3rem; }
+  .svc .btn { align-self: stretch; }
+
+  .pick, .quote { grid-column: 1; }
+  .quote { grid-row: auto; position: static; }
+
+  .craft__stage { display: none; }
+  .craft__grid { margin-top: 40px; }
+  .step { min-height: 0; padding: 0 0 56px 22px; }
+  .step__media { display: block; aspect-ratio: 4 / 3; margin-top: 8px; }
+  .studio__intro .ar { justify-self: stretch; }
+  .step h3 { color: var(--text); }
+
+  .booking__media { height: 56vh; min-height: 320px; }
+  .footer__cols { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 700px) {
+  .hero__foot .actions { align-items: stretch; }
+  /* shorter travel and quicker reveals on phones */
+  :root { --t-reveal: .85s; }
+  .js [data-reveal="rise"], .js [data-reveal="stagger"] > * { translate: 0 12px; transition-delay: 0s; }
+  .js .reveal-mask img { scale: 1.05; }
+  .btn { gap: 16px; }
+  .svc .btn, .form__send, .quote .btn { width: 100%; }
+  .done .actions .btn { width: 100%; }
+  .hero__foot .actions { width: 100%; flex-direction: column; }
+  .hero__media img { object-position: 60% center; }
+  .gallery__grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 44vw; gap: 6px; padding-inline: 6px; }
+  .gallery__grid .shot { grid-column: auto; grid-row: auto; }
+  .gallery__grid .shot--1, .gallery__grid .shot--6, .gallery__grid .shot--9, .gallery__grid .shot--10 { grid-column: 1 / -1; }
+  .gallery__grid .shot--1, .gallery__grid .shot--4, .gallery__grid .shot--5 { grid-row: span 2; }
+  .shot__cap { translate: 0; }
+  .pick--car > div { grid-template-columns: 1fr 1fr; }
+  .pick--car label:nth-child(3) { border-left: 0; }
+  .pick--car label:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .pick--svc span { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; padding-block: 10px; }
+  .form { grid-template-columns: 1fr; }
+  .chapter { display: none; }
+}
+@media (max-width: 380px) { .footer__cols { grid-template-columns: 1fr; } }
+@media (max-height: 560px) and (orientation: landscape) { .intro__logo { font-size: 4rem; } .intro__text { bottom: 80px; min-height: 120px; } .hero { height: auto; padding-top: 100px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-delay: 0s !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
+  .intro .intro__line { position: static; animation: none; opacity: 1; font-size: 1.3rem; }
+  .intro__text { display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; }
+  .intro .intro__brand { position: static; margin-top: 20px; }
+  .intro .intro__car { opacity: 1; mask-image: none; -webkit-mask-image: none; }
+  .intro__beam { display: none; }
+  .hero__media img, .media img { scale: 1 !important; translate: none !important; }
+  .js [data-reveal] , .js [data-reveal] * , .js .hero__foot, .js .hero__spec, .js .line > span { translate: none !important; }
+  .js [data-reveal="rise"], .js [data-reveal="stagger"] > *, .js .hero__foot, .js .hero__spec { opacity: 1 !important; }
+  .js .line > span { transform: none; }
+  .js .reveal-mask img { clip-path: none !important; }
+  .ripple { display: none; }
+}
+</style>
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+    try { if (sessionStorage.getItem('vanta-intro') || location.hash) document.documentElement.classList.add('intro-seen'); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="VANTA intro" tabindex="-1">
+    <figure class="intro__car media"><img src="https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?auto=format&fit=crop&q=75&w=1800" srcset="https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?auto=format&fit=crop&q=75&w=1800 1800w, https://images.unsplash.com/photo-1645400379459-f6fd3d963fd4?auto=format&fit=crop&q=75&w=2200 2200w" sizes="100vw" alt="سيارة رياضية سوداء في غرفة مظلمة" fetchpriority="high" decoding="async" ></figure>
+    <div class="intro__beam" aria-hidden="true"></div>
+    <div class="intro__text" lang="en">
+      <p class="intro__line intro__line--1">Beyond the surface.</p>
+      <p class="intro__line intro__line--2">We redefine the finish.</p>
+      <div class="intro__brand">
+        <p class="intro__logo">VANTA</p>
+        <button class="btn btn--explore btn--solid" type="button" data-intro-close><span class="btn__label"><span>Explore Studio</span><span aria-hidden="true">Explore Studio</span></span><span class="btn__icon btn__icon--right" aria-hidden="true"><i></i><i></i></span></button>
+      </div>
+    </div>
+    <div class="intro__tools">
+      <button class="textbtn" type="button" id="sound" aria-pressed="false">Sound off</button>
+      <button class="textbtn" type="button" data-intro-close>Skip intro</button>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="VANTA, back to top">VANTA</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__label">Menu</span><i aria-hidden="true"></i></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="#studio">Studio</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#craft">Craftsmanship</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Contact</a></li>
+      <li class="menu__ink" aria-hidden="true" role="presentation"></li></ul>
+      <a class="btn btn--book btn--line menu__cta" href="#booking"><span class="btn__label"><span>Book Your Session</span><span aria-hidden="true">Book Your Session</span></span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+      <p class="menu__meta ar" lang="ar" dir="rtl" data-cfg="hours"></p>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <figure class="hero__media media" data-parallax><img src="https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=1800" srcset="https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=1800 1800w, https://images.unsplash.com/photo-1616591938558-fb03d845567b?auto=format&fit=crop&q=75&w=2200 2200w" sizes="100vw" alt="سيارة سوداء مطفية بمصابيح LED مضاءة داخل صالة عرض" fetchpriority="high" decoding="async" ></figure>
+      <div class="hero__content" lang="en">
+        <h1 id="hero-title" class="hero__title">
+          <span class="line"><span>Your car.</span></span>
+          <span class="line"><span>Our obsession.</span></span>
+        </h1>
+        <div class="hero__foot">
+          <p>Precision detailing. Protection. Perfection.</p>
+          <div class="actions">
+            <a class="btn btn--explore btn--solid" href="#services"><span class="btn__label"><span>Discover Our Services</span><span aria-hidden="true">Discover Our Services</span></span><span class="btn__icon btn__icon--down" aria-hidden="true"><i></i><i></i></span></a>
+            <a class="btn btn--book btn--line" href="#booking"><span class="btn__label"><span>Book Your Session</span><span aria-hidden="true">Book Your Session</span></span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+          </div>
+        </div>
+      </div>
+      <dl class="hero__spec" lang="en">
+        <div><dt class="sr-only">Chapter</dt><dd>01 / 05</dd></div>
+        <div><dt class="sr-only">Established</dt><dd>Est. 2024</dd></div>
+        <div><dt class="sr-only">Discipline</dt><dd>Automotive care</dd></div>
+      </dl>
+    </section>
+
+    <div class="chapter" aria-hidden="true"><b id="chapter-num">01</b><span>/ 05</span><em id="chapter-name">Studio</em></div>
+
+    <section class="studio wrap" id="studio" data-chapter="1" data-chapter-name="Studio" aria-labelledby="studio-title">
+      <div class="studio__intro">
+        <h2 id="studio-title" class="display" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">The finish is</span></span><span class="mask"><span style="--i:1">the evidence.</span></span></h2>
+        <div class="ar" lang="ar" dir="rtl" data-reveal="rise">
+          <p>في VANTA نبدأ بقياس الطلاء وفحصه تحت الضوء، ثم نقرر ما يحتاجه فعلا. لا خطوة بلا سبب، ولا تسليم قبل مراجعة السطح قطعة قطعة.</p>
+        </div>
+      </div>
+
+      <div class="ba-head" data-reveal="rise">
+        <h3 lang="en">Paint Transformation.</h3>
+        <p class="ar" lang="ar" dir="rtl">اسحب المؤشر لترى الفرق.</p>
+      </div>
+      <div class="ba media" id="ba" style="--pos: 50%">
+        <img class="ba__img ba__after" src="https://images.unsplash.com/photo-1594051673969-172a6f721d3c?auto=format&fit=crop&q=75&w=1800" srcset="https://images.unsplash.com/photo-1594051673969-172a6f721d3c?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1594051673969-172a6f721d3c?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1594051673969-172a6f721d3c?auto=format&fit=crop&q=75&w=1800 1800w, https://images.unsplash.com/photo-1594051673969-172a6f721d3c?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 1400px) 100vw, 1400px" alt="لقطة قريبة لسيارة BMW سوداء بعد التلميع" loading="lazy" decoding="async" draggable="false">
+        <div class="ba__before" aria-hidden="true"><img class="ba__img" id="ba-before" alt="" draggable="false"><canvas class="ba__swirls"></canvas></div>
+        <span class="ba__tag ba__tag--before" lang="en">Before</span>
+        <span class="ba__tag ba__tag--after" lang="en">After</span>
+        <div class="ba__bar" aria-hidden="true"><span></span></div>
+        <input class="ba__range" id="ba-range" type="range" min="0" max="100" value="50" step="1" aria-label="مقارنة قبل وبعد: نسبة الجزء الظاهر من صورة قبل">
+      </div>
+      <p class="note ar" id="ba-note" lang="ar" dir="rtl">محاكاة توضيحية: صورة «قبل» هي نفس اللقطة مع تأثير بهتان وخدوش دقيقة، وليست نتيجة عمل فعلي.</p>
+    </section>
+
+    <section class="services" id="services" data-chapter="2" data-chapter-name="Services" aria-labelledby="services-title">
+      <header class="section-head wrap">
+        <h2 id="services-title" class="display" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Services</span></span></h2>
+        <p class="ar" lang="ar" dir="rtl" data-reveal="rise">ست خدمات، كل واحدة تعالج طبقة مختلفة من حالة سيارتك.</p>
+      </header>
+
+      <article class="svc svc--correction" id="svc-correction">
+        <figure class="svc__media media reveal-mask"><img src="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&q=75&w=1600" srcset="https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&q=75&w=1600 1600w, https://images.unsplash.com/photo-1780558852670-3f49298ecc1f?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 62vw" alt="تلميع غطاء محرك سيارة بماكينة تلميع دوارة" loading="lazy" decoding="async" ></figure>
+        <div class="svc__body" data-reveal="stagger">
+          <span class="svc__num" aria-hidden="true">01</span>
+          <h3 class="svc__title" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Paint Correction</span></span></h3>
+          <div class="ar" lang="ar" dir="rtl">
+            <p class="svc__name">تصحيح الطلاء</p>
+            <p class="svc__desc">إزالة الخدوش الدقيقة وتحسين انعكاسات الطلاء.</p>
+            <details class="svc__more">
+              <summary><span>تفاصيل الخدمة</span><i aria-hidden="true"></i></summary>
+              <ul><li>قياس سُمك الطلاء قبل أي تلميع</li><li>تلميع على مرحلة أو أكثر حسب حالة السطح</li><li>معالجة الدوائر الدقيقة وبهتان اللمعة</li><li>مراجعة السطح تحت إضاءة فحص</li></ul>
+              <p class="svc__dur">المدة التقريبية: يوم إلى يومين</p>
+            </details>
+          </div>
+          <a class="btn btn--service btn--line" href="#booking" data-book="correction"><span class="btn__label"><span>Book Service</span><span aria-hidden="true">Book Service</span></span><span class="sr-only">: Paint Correction</span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+        </div>
+      </article>
+      <article class="svc svc--ceramic" id="svc-ceramic">
+        <figure class="svc__media media reveal-mask"><img src="https://images.unsplash.com/photo-1780586585338-c56fe47b49f4?auto=format&fit=crop&q=75&w=1600" srcset="https://images.unsplash.com/photo-1780586585338-c56fe47b49f4?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1780586585338-c56fe47b49f4?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1780586585338-c56fe47b49f4?auto=format&fit=crop&q=75&w=1600 1600w, https://images.unsplash.com/photo-1780586585338-c56fe47b49f4?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 62vw" alt="قطرات ماء متكورة على غطاء محرك رمادي لامع" loading="lazy" decoding="async" ></figure>
+        <div class="svc__body" data-reveal="stagger">
+          <span class="svc__num" aria-hidden="true">02</span>
+          <h3 class="svc__title" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Ceramic Coating</span></span></h3>
+          <div class="ar" lang="ar" dir="rtl">
+            <p class="svc__name">طلاء السيراميك</p>
+            <p class="svc__desc">حماية الطلاء وتعزيز اللمعان.</p>
+            <details class="svc__more">
+              <summary><span>تفاصيل الخدمة</span><i aria-hidden="true"></i></summary>
+              <ul><li>إزالة الشوائب والزيوت من السطح</li><li>تطبيق الطبقة قطعة بقطعة</li><li>زمن معالجة قبل التسليم</li><li>إرشادات العناية بعد التطبيق</li></ul>
+              <p class="svc__dur">المدة التقريبية: يومان إلى ثلاثة</p>
+            </details>
+          </div>
+          <a class="btn btn--service btn--line" href="#booking" data-book="ceramic"><span class="btn__label"><span>Book Service</span><span aria-hidden="true">Book Service</span></span><span class="sr-only">: Ceramic Coating</span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+        </div>
+      </article>
+      <article class="svc svc--ppf" id="svc-ppf">
+        <figure class="svc__media media reveal-mask"><img src="https://images.unsplash.com/photo-1632605179016-7e21ad342b14?auto=format&fit=crop&q=75&w=1600" srcset="https://images.unsplash.com/photo-1632605179016-7e21ad342b14?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1632605179016-7e21ad342b14?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1632605179016-7e21ad342b14?auto=format&fit=crop&q=75&w=1600 1600w, https://images.unsplash.com/photo-1632605179016-7e21ad342b14?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 62vw" alt="فني يقص فيلم حماية بالمقص أثناء التجهيز" loading="lazy" decoding="async" ></figure>
+        <div class="svc__body" data-reveal="stagger">
+          <span class="svc__num" aria-hidden="true">03</span>
+          <h3 class="svc__title" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Paint Protection Film</span></span></h3>
+          <div class="ar" lang="ar" dir="rtl">
+            <p class="svc__name">أفلام حماية الطلاء</p>
+            <p class="svc__desc">حماية متقدمة لسطح السيارة.</p>
+            <details class="svc__more">
+              <summary><span>تفاصيل الخدمة</span><i aria-hidden="true"></i></summary>
+              <ul><li>تغطية أمامية أو كاملة</li><li>قص الفيلم على مقاس كل قطعة</li><li>لف الحواف حيث يسمح التصميم</li><li>فحص الفقاعات والحواف قبل التسليم</li></ul>
+              <p class="svc__dur">المدة التقريبية: ثلاثة إلى خمسة أيام</p>
+            </details>
+          </div>
+          <a class="btn btn--service btn--line" href="#booking" data-book="ppf"><span class="btn__label"><span>Book Service</span><span aria-hidden="true">Book Service</span></span><span class="sr-only">: Paint Protection Film</span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+        </div>
+      </article>
+      <article class="svc svc--interior" id="svc-interior">
+        <figure class="svc__media media reveal-mask"><img src="https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&q=75&w=1600" srcset="https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&q=75&w=1600 1600w, https://images.unsplash.com/photo-1771491237209-b89bc7290588?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 62vw" alt="تنظيف تابلوه سيارة بفرشاة دقيقة" loading="lazy" decoding="async" ></figure>
+        <div class="svc__body" data-reveal="stagger">
+          <span class="svc__num" aria-hidden="true">04</span>
+          <h3 class="svc__title" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Interior Detailing</span></span></h3>
+          <div class="ar" lang="ar" dir="rtl">
+            <p class="svc__name">العناية بالمقصورة</p>
+            <p class="svc__desc">تنظيف وتفصيل داخلي احترافي.</p>
+            <details class="svc__more">
+              <summary><span>تفاصيل الخدمة</span><i aria-hidden="true"></i></summary>
+              <ul><li>شفط وتنظيف الأرضيات والمقاعد</li><li>عناية بالجلد بمواد مناسبة لنوعه</li><li>فرش دقيقة لفتحات التكييف والأزرار</li><li>تنظيف الزجاج من الداخل</li></ul>
+              <p class="svc__dur">المدة التقريبية: من أربع إلى ست ساعات</p>
+            </details>
+          </div>
+          <a class="btn btn--service btn--line" href="#booking" data-book="interior"><span class="btn__label"><span>Book Service</span><span aria-hidden="true">Book Service</span></span><span class="sr-only">: Interior Detailing</span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+        </div>
+      </article>
+      <article class="svc svc--exterior" id="svc-exterior">
+        <figure class="svc__media media reveal-mask"><img src="https://images.unsplash.com/photo-1761934657948-708146148588?auto=format&fit=crop&q=75&w=1600" srcset="https://images.unsplash.com/photo-1761934657948-708146148588?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1761934657948-708146148588?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1761934657948-708146148588?auto=format&fit=crop&q=75&w=1600 1600w, https://images.unsplash.com/photo-1761934657948-708146148588?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 62vw" alt="قطعة قماش ميكروفايبر رمادية على غطاء محرك أسود" loading="lazy" decoding="async" ></figure>
+        <div class="svc__body" data-reveal="stagger">
+          <span class="svc__num" aria-hidden="true">05</span>
+          <h3 class="svc__title" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Exterior Detailing</span></span></h3>
+          <div class="ar" lang="ar" dir="rtl">
+            <p class="svc__name">العناية الخارجية</p>
+            <p class="svc__desc">عناية شاملة بالسطح الخارجي.</p>
+            <details class="svc__more">
+              <summary><span>تفاصيل الخدمة</span><i aria-hidden="true"></i></summary>
+              <ul><li>غسيل وإزالة الملوثات الملتصقة</li><li>تنظيف الجنوط وأقواس العجلات</li><li>حماية البلاستيك والكاوتش</li><li>طبقة لمعان واقية</li></ul>
+              <p class="svc__dur">المدة التقريبية: من ثلاث إلى خمس ساعات</p>
+            </details>
+          </div>
+          <a class="btn btn--service btn--line" href="#booking" data-book="exterior"><span class="btn__label"><span>Book Service</span><span aria-hidden="true">Book Service</span></span><span class="sr-only">: Exterior Detailing</span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+        </div>
+      </article>
+      <article class="svc svc--wash" id="svc-wash">
+        <figure class="svc__media media reveal-mask"><img src="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&q=75&w=1600" srcset="https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&q=75&w=1600 1600w, https://images.unsplash.com/photo-1761312834150-4beefff097a7?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 62vw" alt="سيارة سوداء مغطاة برغوة الغسيل" loading="lazy" decoding="async" ></figure>
+        <div class="svc__body" data-reveal="stagger">
+          <span class="svc__num" aria-hidden="true">06</span>
+          <h3 class="svc__title" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Premium Wash</span></span></h3>
+          <div class="ar" lang="ar" dir="rtl">
+            <p class="svc__name">الغسيل المتقن</p>
+            <p class="svc__desc">غسيل احترافي بتفاصيل دقيقة.</p>
+            <details class="svc__more">
+              <summary><span>تفاصيل الخدمة</span><i aria-hidden="true"></i></summary>
+              <ul><li>رغوة مبدئية لتفكيك الأتربة</li><li>طريقة الدلوين لتقليل الخدوش</li><li>تجفيف بفوط ميكروفايبر وهواء</li><li>لمسة أخيرة للزجاج والإطارات</li></ul>
+              <p class="svc__dur">المدة التقريبية: من ساعة إلى ساعتين</p>
+            </details>
+          </div>
+          <a class="btn btn--service btn--line" href="#booking" data-book="wash"><span class="btn__label"><span>Book Service</span><span aria-hidden="true">Book Service</span></span><span class="sr-only">: Premium Wash</span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="estimate" id="estimate" aria-labelledby="estimate-title">
+      <div class="wrap estimate__grid">
+        <header class="estimate__head">
+          <h2 id="estimate-title" class="display" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Build your</span></span><span class="mask"><span style="--i:1">session</span></span></h2>
+          <p class="ar" lang="ar" dir="rtl" data-reveal="rise">اختر نوع السيارة ثم الخدمة لتظهر التكلفة التقديرية.</p>
+        </header>
+        <fieldset class="pick pick--car"><legend lang="ar" dir="rtl">نوع السيارة</legend><div id="est-cars"></div></fieldset>
+        <fieldset class="pick pick--svc"><legend lang="ar" dir="rtl">الخدمة</legend><div id="est-services"></div></fieldset>
+        <div class="quote">
+          <p class="quote__sel" id="est-selection" lang="en"></p>
+          <p class="quote__price" aria-live="polite" aria-atomic="true"><span id="est-price">0</span> <small id="est-currency">EGP</small></p>
+          <p class="ar note" lang="ar" dir="rtl">السعر تقريبي ويبدأ من هذه القيمة. السعر النهائي يتحدد بعد معاينة السيارة.</p>
+          <a class="btn btn--book btn--solid" href="#booking" id="est-book"><span class="btn__label"><span>Book This Session</span><span aria-hidden="true">Book This Session</span></span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="craft wrap" id="craft" data-chapter="3" data-chapter-name="Craftsmanship" aria-labelledby="craft-title">
+      <h2 id="craft-title" class="display" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">The Craft</span></span></h2>
+      <div class="craft__grid">
+        <div class="craft__stage media" aria-hidden="true" id="stage"></div>
+        <ol class="steps">
+          <li class="step is-active" data-step="0">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h3 lang="en">Inspection</h3>
+            <p class="ar" lang="ar" dir="rtl">فحص السيارة وتحديد حالة الطلاء.</p>
+            <figure class="step__media media"><img src="https://images.unsplash.com/photo-1708805282676-0c15476eb8a2?auto=format&fit=crop&q=75&w=1200" srcset="https://images.unsplash.com/photo-1708805282676-0c15476eb8a2?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1708805282676-0c15476eb8a2?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1708805282676-0c15476eb8a2?auto=format&fit=crop&q=75&w=1200 1200w, https://images.unsplash.com/photo-1708805282676-0c15476eb8a2?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 50vw" alt="فني يعاين سيارة داخل ورشة" loading="lazy" decoding="async" ></figure>
+          </li>
+          <li class="step" data-step="1">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h3 lang="en">Preparation</h3>
+            <p class="ar" lang="ar" dir="rtl">التجهيز والتنظيف الأولي.</p>
+            <figure class="step__media media"><img src="https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?auto=format&fit=crop&q=75&w=1200" srcset="https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?auto=format&fit=crop&q=75&w=1200 1200w, https://images.unsplash.com/photo-1608506375591-b90e1f955e4b?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 50vw" alt="رش رغوة التنظيف على سيارة رياضية سوداء" loading="lazy" decoding="async" ></figure>
+          </li>
+          <li class="step" data-step="2">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h3 lang="en">Correction</h3>
+            <p class="ar" lang="ar" dir="rtl">معالجة الطلاء والتلميع.</p>
+            <figure class="step__media media"><img src="https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&q=75&w=1200" srcset="https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&q=75&w=1200 1200w, https://images.unsplash.com/photo-1708805282706-f44730b7e527?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 50vw" alt="فني يلمع سيارة يدويا داخل ورشة" loading="lazy" decoding="async" ></figure>
+          </li>
+          <li class="step" data-step="3">
+            <span class="step__num" aria-hidden="true">04</span>
+            <h3 lang="en">Protection</h3>
+            <p class="ar" lang="ar" dir="rtl">تطبيق طبقات الحماية المناسبة.</p>
+            <figure class="step__media media"><img src="https://images.unsplash.com/photo-1632605157148-6313421c504b?auto=format&fit=crop&q=75&w=1200" srcset="https://images.unsplash.com/photo-1632605157148-6313421c504b?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1632605157148-6313421c504b?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1632605157148-6313421c504b?auto=format&fit=crop&q=75&w=1200 1200w, https://images.unsplash.com/photo-1632605157148-6313421c504b?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 50vw" alt="يد بقفاز تطبق طبقة حماية على سيارة زرقاء" loading="lazy" decoding="async" ></figure>
+          </li>
+          <li class="step" data-step="4">
+            <span class="step__num" aria-hidden="true">05</span>
+            <h3 lang="en">Final Detail</h3>
+            <p class="ar" lang="ar" dir="rtl">الفحص النهائي وتسليم السيارة.</p>
+            <figure class="step__media media"><img src="https://images.unsplash.com/photo-1774578432950-66cedc94d446?auto=format&fit=crop&q=75&w=1200" srcset="https://images.unsplash.com/photo-1774578432950-66cedc94d446?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1774578432950-66cedc94d446?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1774578432950-66cedc94d446?auto=format&fit=crop&q=75&w=1200 1200w, https://images.unsplash.com/photo-1774578432950-66cedc94d446?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 50vw" alt="سيارة مرسيدس رياضية سوداء جاهزة داخل المرآب" loading="lazy" decoding="async" ></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery" data-chapter="4" data-chapter-name="Gallery" aria-labelledby="gallery-title">
+      <header class="section-head wrap">
+        <h2 id="gallery-title" class="display" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Gallery</span></span></h2>
+        <p class="ar" lang="ar" dir="rtl" data-reveal="rise">صور فوتوغرافية مختارة للعرض. اضغط على أي صورة لتكبيرها.</p>
+      </header>
+      <div class="gallery__grid">
+        <button class="shot shot--1 reveal-mask" type="button" data-index="0" data-caption="Porsche">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="Porsche سوداء أثناء الحركة" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Porsche</span>
+        </button>
+        <button class="shot shot--2 reveal-mask" type="button" data-index="1" data-caption="Porsche 911">
+          <img src="https://images.unsplash.com/photo-1629935252276-2e9267f778a1?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1629935252276-2e9267f778a1?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1629935252276-2e9267f778a1?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1629935252276-2e9267f778a1?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1629935252276-2e9267f778a1?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="Porsche 911 سوداء أمام باب معدني" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Porsche 911</span>
+        </button>
+        <button class="shot shot--3 reveal-mask" type="button" data-index="2" data-caption="Matte pair, Monaco">
+          <img src="https://images.unsplash.com/photo-1617814086906-d847a8bc6fca?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1617814086906-d847a8bc6fca?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1617814086906-d847a8bc6fca?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1617814086906-d847a8bc6fca?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1617814086906-d847a8bc6fca?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="سيارتان رياضيتان بلون أسود مطفي على رصيف ميناء" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Matte pair, Monaco</span>
+        </button>
+        <button class="shot shot--4 reveal-mask" type="button" data-index="3" data-caption="Mercedes cabin">
+          <img src="https://images.unsplash.com/photo-1471174617910-3e9c04f58ff5?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1471174617910-3e9c04f58ff5?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1471174617910-3e9c04f58ff5?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1471174617910-3e9c04f58ff5?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1471174617910-3e9c04f58ff5?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="مقصورة Mercedes-Benz سوداء" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Mercedes cabin</span>
+        </button>
+        <button class="shot shot--5 reveal-mask" type="button" data-index="4" data-caption="Ferrari">
+          <img src="https://images.unsplash.com/photo-1596639410348-8470f7fa9f84?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1596639410348-8470f7fa9f84?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1596639410348-8470f7fa9f84?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1596639410348-8470f7fa9f84?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1596639410348-8470f7fa9f84?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="سيارة Ferrari حمراء متوقفة" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Ferrari</span>
+        </button>
+        <button class="shot shot--6 reveal-mask" type="button" data-index="5" data-caption="911 after dark">
+          <img src="https://images.unsplash.com/photo-1607082615064-eb85a8c1f4cd?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1607082615064-eb85a8c1f4cd?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1607082615064-eb85a8c1f4cd?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1607082615064-eb85a8c1f4cd?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1607082615064-eb85a8c1f4cd?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="Porsche 911 سوداء على الطريق ليلا" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">911 after dark</span>
+        </button>
+        <button class="shot shot--7 reveal-mask" type="button" data-index="6" data-caption="Range Rover">
+          <img src="https://images.unsplash.com/photo-1758545241974-ea76f6e8edfa?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1758545241974-ea76f6e8edfa?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1758545241974-ea76f6e8edfa?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1758545241974-ea76f6e8edfa?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1758545241974-ea76f6e8edfa?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="Range Rover سوداء في شوارع المدينة" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Range Rover</span>
+        </button>
+        <button class="shot shot--8 reveal-mask" type="button" data-index="7" data-caption="Headlights">
+          <img src="https://images.unsplash.com/photo-1719906238389-82415b2ff612?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1719906238389-82415b2ff612?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1719906238389-82415b2ff612?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1719906238389-82415b2ff612?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1719906238389-82415b2ff612?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="المصابيح الأمامية لسيارة في الظلام" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Headlights</span>
+        </button>
+        <button class="shot shot--9 reveal-mask" type="button" data-index="8" data-caption="BMW">
+          <img src="https://images.unsplash.com/photo-1626381958625-f4e4ea343925?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1626381958625-f4e4ea343925?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1626381958625-f4e4ea343925?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1626381958625-f4e4ea343925?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1626381958625-f4e4ea343925?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="سيارة BMW سوداء على الطريق" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">BMW</span>
+        </button>
+        <button class="shot shot--10 reveal-mask" type="button" data-index="9" data-caption="Night, cobblestone">
+          <img src="https://images.unsplash.com/photo-1635707109073-922d81b61ae2?auto=format&fit=crop&q=75&w=1400" srcset="https://images.unsplash.com/photo-1635707109073-922d81b61ae2?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1635707109073-922d81b61ae2?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1635707109073-922d81b61ae2?auto=format&fit=crop&q=75&w=1400 1400w, https://images.unsplash.com/photo-1635707109073-922d81b61ae2?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 700px) 100vw, 50vw" alt="سيارة متوقفة في الظلام على أرضية حجرية" loading="lazy" decoding="async" >
+          <span class="shot__cap" lang="en">Night, cobblestone</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="voices wrap" aria-labelledby="voices-title">
+      <h2 id="voices-title" class="sr-only">آراء العملاء</h2>
+      <div class="voices__stage ar" lang="ar" dir="rtl" aria-live="polite">
+        <figure class="voice is-active"><blockquote><p>استلمت السيارة وكأن الطلاء أعمق من يوم خروجها من الوكالة.</p></blockquote><figcaption>كريم م. — Porsche 911</figcaption></figure>
+        <figure class="voice" inert><blockquote><p>شرحوا لي ما تحتاجه السيارة وما لا تحتاجه. هذا ما جعلني أعود.</p></blockquote><figcaption>نادين س. — Range Rover</figcaption></figure>
+        <figure class="voice" inert><blockquote><p>تفاصيل المقصورة كانت أنظف مما كنت ألاحظه أصلا.</p></blockquote><figcaption>عمر ح. — Mercedes-Benz</figcaption></figure>
+      </div>
+      <div class="voices__nav">
+        <div class="voices__btns">
+          <button type="button" class="textbtn" data-voice="-1">Previous</button>
+          <span id="voice-count">1 / 3</span>
+          <button type="button" class="textbtn" data-voice="1">Next</button>
+        </div>
+        <p class="note ar" lang="ar" dir="rtl">آراء وأسماء تجريبية للعرض فقط، وليست تقييمات حقيقية.</p>
+      </div>
+    </section>
+
+    <section class="booking" id="booking" data-chapter="5" data-chapter-name="Contact" aria-labelledby="booking-title">
+      <figure class="booking__media media"><img src="https://images.unsplash.com/photo-1704476944918-c1258561ebb9?auto=format&fit=crop&q=75&w=1200" srcset="https://images.unsplash.com/photo-1704476944918-c1258561ebb9?auto=format&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1704476944918-c1258561ebb9?auto=format&fit=crop&q=75&w=1024 1024w, https://images.unsplash.com/photo-1704476944918-c1258561ebb9?auto=format&fit=crop&q=75&w=1200 1200w, https://images.unsplash.com/photo-1704476944918-c1258561ebb9?auto=format&fit=crop&q=75&w=2200 2200w" sizes="(max-width: 900px) 100vw, 45vw" alt="هيكل سيارة يظهر في الظلام على خلفية سوداء" loading="lazy" decoding="async" ></figure>
+      <div class="booking__panel">
+        <h2 id="booking-title" class="display" lang="en" data-reveal="lines"><span class="mask"><span style="--i:0">Book your</span></span><span class="mask"><span style="--i:1">session</span></span></h2>
+        <form id="form" class="form ar" lang="ar" dir="rtl" novalidate>
+          <p class="form__lead">املأ البيانات وسنجهز رسالة واتساب ترسلها أنت. الموعد لا يتأكد إلا بعد رد المركز.</p>
+          <div class="field"><label for="f-name">الاسم</label><div class="control"><input id="f-name" name="name" autocomplete="name" required></div><p class="err" id="e-name"></p></div>
+          <div class="field"><label for="f-phone">رقم الهاتف</label><div class="control"><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" required></div><p class="err" id="e-phone"></p></div>
+          <div class="field"><label for="f-car">نوع السيارة</label><div class="control"><select id="f-car" name="car" required><option value="">اختر النوع</option></select></div><p class="err" id="e-car"></p></div>
+          <div class="field"><label for="f-model">موديل السيارة</label><div class="control"><input id="f-model" name="model" placeholder="مثال: BMW X5 2023" required></div><p class="err" id="e-model"></p></div>
+          <div class="field"><label for="f-service">الخدمة المطلوبة</label><div class="control"><select id="f-service" name="service" required><option value="">اختر الخدمة</option><option value="correction">تصحيح الطلاء (Paint Correction)</option><option value="ceramic">طلاء السيراميك (Ceramic Coating)</option><option value="ppf">أفلام حماية الطلاء (Paint Protection Film)</option><option value="interior">العناية بالمقصورة (Interior Detailing)</option><option value="exterior">العناية الخارجية (Exterior Detailing)</option><option value="wash">الغسيل المتقن (Premium Wash)</option></select></div><p class="err" id="e-service"></p></div>
+          <div class="field"><label for="f-date">التاريخ المفضل</label><div class="control"><input id="f-date" name="date" type="date" required></div><p class="err" id="e-date"></p></div>
+          <div class="field field--wide"><label for="f-notes">ملاحظات (اختياري)</label><div class="control"><textarea id="f-notes" name="notes" rows="3" maxlength="500"></textarea></div></div>
+          <button class="btn btn--book btn--solid form__send" type="submit"><span class="btn__label"><span>إرسال عبر واتساب</span><span aria-hidden="true">إرسال عبر واتساب</span></span><span class="btn__icon btn__icon--left" aria-hidden="true"><i></i><i></i></span></button>
+          <p class="form__status field--wide" id="form-status" role="status"></p>
+          <div class="done field--wide" id="done" hidden>
+            <svg class="done__mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" pathLength="1"/><path d="M14 25l7 7 14-15" pathLength="1"/></svg>
+            <h3 tabindex="-1" id="done-title">رسالة الحجز جاهزة</h3>
+            <p>بقيت خطوة: اضغط إرسال داخل واتساب. يتأكد موعدك بعد رد المركز.</p>
+            <pre id="done-msg"></pre>
+            <div class="actions">
+              <a class="btn btn--book btn--solid" id="done-open" target="_blank" rel="noopener"><span class="btn__label"><span>فتح واتساب</span><span aria-hidden="true">فتح واتساب</span></span><span class="btn__icon btn__icon--left" aria-hidden="true"><i></i><i></i></span></a>
+              <button type="button" class="textbtn" id="done-copy">نسخ الرسالة</button>
+              <button type="button" class="textbtn" id="done-edit">تعديل البيانات</button>
+            </div>
+          </div>
+        </form>
+        <noscript><p class="ar" dir="rtl">نموذج الحجز يحتاج تفعيل JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="footer__cols" data-reveal="stagger">
+      <div><h2>Visit</h2><p class="ar" lang="ar" dir="rtl" data-cfg="address">القاهرة (عنوان تجريبي)</p><a data-link="map" target="_blank" rel="noopener">Location on map</a></div>
+      <div><h2>Working Hours</h2><p class="ar" lang="ar" dir="rtl" data-cfg="hours">السبت إلى الخميس، 10 ص – 8 م</p></div>
+      <div><h2>Follow</h2><a data-link="instagram" target="_blank" rel="noopener">Instagram</a><a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a></div>
+      <nav aria-label="Quick links"><h2>Quick Links</h2><a href="#studio">Studio</a><a href="#services">Services</a><a href="#craft">Craftsmanship</a><a href="#gallery">Gallery</a></nav>
+    </div>
+    <a class="footer__book" href="#booking"><span>Book Your Session</span><span class="btn__icon btn__icon--up" aria-hidden="true"><i></i><i></i></span></a>
+    <p class="footer__mark" data-reveal="lines"><span class="mask"><span>VANTA</span></span></p>
+    <div class="footer__base"><span>© <span id="year">2026</span> VANTA Automotive Detailing Studio</span><span>Photography: Unsplash</span><button type="button" class="textbtn" id="replay">Replay intro</button></div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Gallery viewer">
+    <button class="textbtn lightbox__close" type="button" data-lb="close">Close</button>
+    <figure><img id="lb-img" alt=""><figcaption><span id="lb-cap" lang="en"></span><span id="lb-count"></span></figcaption></figure>
+    <button class="textbtn lightbox__prev" type="button" data-lb="-1">Previous</button>
+    <button class="textbtn lightbox__next" type="button" data-lb="1">Next</button>
+  </dialog>
+<script>
+/* كل ما قد تحتاج تغييره موجود هنا. */
+window.VANTA = {
+  // رقم واتساب بصيغة دولية بدون + أو أصفار بادئة. مثال الشكل: 2010XXXXXXXX
+  // الرقم الحالي تجريبي (غير صالح عمدا) حتى لا تصل رسائل لشخص حقيقي.
+  whatsapp: '200000000000',
+  instagram: 'https://www.instagram.com/',
+  map: 'https://www.google.com/maps/search/?api=1&query=Cairo',
+  address: 'القاهرة (عنوان تجريبي)',
+  hours: 'السبت إلى الخميس، 10 ص – 8 م',
+  currency: 'EGP',
+
+  // صورة «قبل» حقيقية لنفس السيارة والزاوية. اتركها فارغة لاستخدام المحاكاة.
+  beforeImage: '',
+
+  vehicles: {
+    sedan:      { en: 'Sedan',      ar: 'سيدان' },
+    suv:        { en: 'SUV',        ar: 'دفع رباعي SUV' },
+    coupe:      { en: 'Coupe',      ar: 'كوبيه' },
+    luxurysuv:  { en: 'Luxury SUV', ar: 'دفع رباعي فاخر' }
+  },
+
+  // أسعار تجريبية «تبدأ من» لكل خدمة حسب نوع السيارة. عدّلها كما تريد.
+  services: {
+    correction: { en: 'Paint Correction',      ar: 'تصحيح الطلاء',       price: { sedan: 4500,  suv: 5500,  coupe: 4500,  luxurysuv: 7000 } },
+    ceramic:    { en: 'Ceramic Coating',       ar: 'طلاء السيراميك',     price: { sedan: 8000,  suv: 9500,  coupe: 8000,  luxurysuv: 12000 } },
+    ppf:        { en: 'Paint Protection Film', ar: 'أفلام حماية الطلاء', price: { sedan: 35000, suv: 45000, coupe: 35000, luxurysuv: 55000 } },
+    interior:   { en: 'Interior Detailing',    ar: 'العناية بالمقصورة',  price: { sedan: 1500,  suv: 2000,  coupe: 1400,  luxurysuv: 2600 } },
+    exterior:   { en: 'Exterior Detailing',    ar: 'العناية الخارجية',   price: { sedan: 1200,  suv: 1600,  coupe: 1200,  luxurysuv: 2000 } },
+    wash:       { en: 'Premium Wash',          ar: 'الغسيل المتقن',      price: { sedan: 400,   suv: 550,   coupe: 400,   luxurysuv: 700 } }
+  }
+};
+</script>
+<script>
+(() => {
+  'use strict';
+  const C = window.VANTA;
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* ---------- image loading and fallback ---------- */
+  const broken = img => img.closest('.media, .shot')?.classList.add('is-broken');
+  $$('img[src]').forEach(img => {
+    const settle = () => img.classList.remove('is-pending');
+    img.addEventListener('load', settle);
+    img.addEventListener('error', () => { settle(); broken(img); });
+    if (!img.complete) img.classList.add('is-pending');
+    else if (!img.naturalWidth) broken(img);
+  });
+
+  /* ---------- config into page ---------- */
+  $$('[data-cfg]').forEach(el => { el.textContent = C[el.dataset.cfg]; });
+  const links = { map: C.map, instagram: C.instagram, whatsapp: `https://wa.me/${C.whatsapp}` };
+  $$('[data-link]').forEach(a => { a.href = links[a.dataset.link]; });
+  $('#year').textContent = new Date().getFullYear();
+
+  /* ---------- intro ---------- */
+  const intro = $('#intro');
+  const behind = () => $$('body > :not(#intro):not(script)');
+  let introTimer, audio;
+
+  function openIntro() {
+    root.classList.remove('intro-seen');
+    intro.hidden = false;
+    intro.classList.remove('is-leaving', 'is-playing');
+    void intro.offsetWidth;
+    intro.classList.add('is-playing');
+    behind().forEach(el => { el.inert = true; });
+    root.classList.add('locked');
+    intro.focus({ preventScroll: true });
+  }
+  function closeIntro() {
+    if (intro.hidden || intro.classList.contains('is-leaving')) return;
+    intro.classList.add('is-leaving');
+    behind().forEach(el => { el.inert = false; });
+    root.classList.remove('locked');
+    root.classList.add('ready');
+    stopSound();
+    try { sessionStorage.setItem('vanta-intro', '1'); } catch (e) {}
+    introTimer = setTimeout(() => { intro.hidden = true; }, reduced.matches ? 0 : 900);
+  }
+  $$('[data-intro-close]').forEach(b => b.addEventListener('click', closeIntro));
+  $('#replay').addEventListener('click', () => { clearTimeout(introTimer); scrollTo({ top: 0, behavior: 'instant' }); openIntro(); });
+  if (root.classList.contains('intro-seen')) { intro.hidden = true; root.classList.add('ready'); }
+  else openIntro();
+
+  /* Optional ambient tone, synthesised so there is no audio file to load. */
+  const soundBtn = $('#sound');
+  function stopSound() {
+    if (audio) { audio.close(); audio = null; }
+    soundBtn.setAttribute('aria-pressed', 'false');
+    soundBtn.textContent = 'Sound off';
+  }
+  soundBtn.addEventListener('click', () => {
+    if (audio) return stopSound();
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    audio = new Ctx();
+    const out = audio.createGain();
+    const filter = audio.createBiquadFilter();
+    filter.type = 'lowpass'; filter.frequency.value = 240;
+    out.gain.setValueAtTime(0, audio.currentTime);
+    out.gain.linearRampToValueAtTime(0.09, audio.currentTime + 2);
+    [55, 55.6, 82.4].forEach(f => {
+      const o = audio.createOscillator();
+      o.type = 'sawtooth'; o.frequency.value = f;
+      o.connect(filter); o.start();
+    });
+    filter.connect(out).connect(audio.destination);
+    soundBtn.setAttribute('aria-pressed', 'true');
+    soundBtn.textContent = 'Sound on';
+  });
+
+  /* ---------- navigation ---------- */
+  const nav = $('#nav'), burger = $('.burger'), menu = $('#menu'), ink = $('.menu__ink');
+  const navLinks = $$('.menu ul a');
+  const mobile = matchMedia('(max-width: 900px)');
+  function setMenu(open) {
+    burger.setAttribute('aria-expanded', String(open));
+    $('.burger__label').textContent = open ? 'Close' : 'Menu';
+    nav.classList.toggle('is-open', open);
+    nav.classList.remove('is-hidden');
+    root.classList.toggle('locked', open);
+    $$('main, footer').forEach(el => { el.inert = open; });
+  }
+  burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  $('.logo').addEventListener('click', () => setMenu(false));
+  mobile.addEventListener('change', () => setMenu(false));
+  addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (!intro.hidden) closeIntro();
+    else if (nav.classList.contains('is-open')) { setMenu(false); burger.focus(); }
+  });
+
+  /* Underline glides to the hovered link, then returns to the current section. */
+  let activeLink = null;
+  function moveInk(link = activeLink) {
+    if (!link) { ink.style.opacity = 0; return; }
+    ink.style.opacity = 1;
+    const x = link.getBoundingClientRect().left - ink.parentElement.getBoundingClientRect().left;
+    ink.style.transform = `translateX(${x}px) scaleX(${link.offsetWidth})`;
+  }
+  navLinks.forEach(a => {
+    a.addEventListener('pointerenter', () => moveInk(a));
+    a.addEventListener('focus', () => moveInk(a));
+    a.addEventListener('blur', () => moveInk());
+  });
+  $('.menu ul').addEventListener('pointerleave', () => moveInk());
+  document.fonts?.ready.then(() => moveInk());
+
+  /* ---------- scroll: nav, active section, chapter counter, craft steps ---------- */
+  const heroImg = $('[data-parallax] img');
+  const chapters = $$('[data-chapter]');
+  const chapter = $('.chapter');
+  const steps = $$('.step');
+  const stage = $('#stage');
+  steps.forEach((s, i) => {
+    const copy = $('img', s).cloneNode();
+    copy.alt = ''; copy.sizes = '60vw';
+    copy.classList.remove('is-pending');
+    copy.classList.toggle('is-active', i === 0);
+    copy.addEventListener('error', () => copy.classList.add('is-missing'));
+    stage.append(copy);
+  });
+  let activeStep = 0, ticking = false, lastY = scrollY;
+  function onScroll() {
+    ticking = false;
+    const y = scrollY, h = innerHeight;
+    nav.classList.toggle('is-solid', y > 40);
+    // On phones the bar steps aside while reading down and returns on the way up.
+    if (!mobile.matches || y < h) nav.classList.remove('is-hidden');
+    else if (Math.abs(y - lastY) > 6) nav.classList.toggle('is-hidden', y > lastY && !nav.contains(document.activeElement));
+    lastY = y;
+
+    let current = null;
+    chapters.forEach(c => { if (c.getBoundingClientRect().top < h * 0.5) current = c; });
+    chapter.classList.toggle('is-visible', y > h * 0.7 && $('.footer').getBoundingClientRect().top > h);
+    if (current) {
+      $('#chapter-num').textContent = '0' + current.dataset.chapter;
+      $('#chapter-name').textContent = current.dataset.chapterName;
+    }
+    const link = current ? navLinks.find(a => a.hash === '#' + current.id) : null;
+    if (link !== activeLink) {
+      activeLink = link || null;
+      navLinks.forEach(a => a === link ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    }
+    if (!$('.menu ul').matches(':hover')) moveInk();
+
+    let next = 0;
+    steps.forEach((s, i) => { if (s.getBoundingClientRect().top < h * 0.55) next = i; });
+    if (next !== activeStep) {
+      activeStep = next;
+      steps.forEach((s, i) => s.classList.toggle('is-active', i === next));
+      $$('img', stage).forEach((img, i) => {
+        img.classList.toggle('is-active', i === next);
+        img.classList.toggle('is-past', i < next);
+      });
+    }
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } startParallax(); }, { passive: true });
+  addEventListener('resize', () => { onScroll(); startParallax(); });
+
+  /* ---------- parallax, desktop pointers only; the loop sleeps once settled ---------- */
+  const fine = matchMedia('(min-width: 901px) and (hover: hover)');
+  const layers = [[heroImg, 0.12], [$('.svc--ppf img'), -0.05], [$('.booking__media img'), -0.04]]
+    .map(([el, speed]) => ({ el, speed, now: 0 }));
+  let looping = false;
+  function parallax() {
+    let moving = false;
+    layers.forEach(l => {
+      const box = l.el.parentElement.getBoundingClientRect();
+      let goal = 0;
+      if (fine.matches && !reduced.matches && box.bottom > 0 && box.top < innerHeight) {
+        goal = l.el === heroImg ? scrollY * l.speed : (box.top + box.height / 2 - innerHeight / 2) * l.speed;
+        if (l.el !== heroImg) goal = Math.max(-18, Math.min(18, goal));
+      }
+      l.now += (goal - l.now) * 0.12;
+      if (Math.abs(goal - l.now) > 0.1) moving = true; else l.now = goal;
+      l.el.style.translate = l.now ? `0 ${l.now.toFixed(2)}px` : '';
+    });
+    looping = moving;
+    if (moving) requestAnimationFrame(parallax);
+  }
+  function startParallax() { if (!looping) { looping = true; requestAnimationFrame(parallax); } }
+  onScroll();
+  startParallax();
+
+  /* ---------- reveals ---------- */
+  const revealable = $$('.reveal-mask, [data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      // Anything already scrolled past is shown too, so jumps never leave gaps.
+      if (en.isIntersecting || en.boundingClientRect.bottom < 0) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+    }), { rootMargin: '0px 0px -6% 0px', threshold: 0.01 });
+    revealable.forEach(el => io.observe(el));
+  } else revealable.forEach(el => el.classList.add('is-in'));
+  // The last lines of the page can sit inside the observer's bottom margin.
+  new IntersectionObserver(([en], o) => { if (en.isIntersecting) { en.target.classList.add('is-in'); o.disconnect(); } }).observe($('.footer__mark'));
+
+  /* ---------- button press feedback ---------- */
+  document.addEventListener('pointerdown', e => {
+    const b = e.target.closest('.btn');
+    if (!b || reduced.matches) return;
+    const box = b.getBoundingClientRect();
+    const dot = document.createElement('span');
+    dot.className = 'ripple'; dot.setAttribute('aria-hidden', 'true');
+    dot.style.left = `${e.clientX - box.left}px`; dot.style.top = `${e.clientY - box.top}px`;
+    b.append(dot);
+    setTimeout(() => dot.remove(), 650);
+  });
+
+  /* ---------- service details open and close smoothly ---------- */
+  $$('.svc__more').forEach(d => {
+    const summary = $('summary', d);
+    let anim;
+    summary.addEventListener('click', e => {
+      e.preventDefault();
+      const opening = !d.classList.contains('is-expanded');
+      const from = d.offsetHeight;
+      anim?.cancel();
+      d.classList.toggle('is-expanded', opening);
+      if (opening) d.open = true;
+      if (reduced.matches || !d.animate) { d.open = opening; return; }
+      const to = opening ? d.scrollHeight + 2 : summary.offsetHeight + 2;
+      anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: 520, easing: 'cubic-bezier(.22,.75,.12,1)' });
+      anim.onfinish = () => { d.open = opening; };
+    });
+  });
+
+  /* ---------- before / after ---------- */
+  const ba = $('#ba'), range = $('#ba-range'), after = $('.ba__after'), before = $('#ba-before');
+  let pos = 50, goal = 50, gliding = false, demo;
+  function glide() {
+    pos += (goal - pos) * 0.22;
+    if (Math.abs(goal - pos) < 0.05) pos = goal;
+    ba.style.setProperty('--pos', pos.toFixed(2) + '%');
+    gliding = pos !== goal;
+    if (gliding) requestAnimationFrame(glide);
+  }
+  function moveTo(v) {
+    goal = v;
+    if (reduced.matches) { pos = v; ba.style.setProperty('--pos', v + '%'); }
+    else if (!gliding) { gliding = true; requestAnimationFrame(glide); }
+  }
+  const stopDemo = () => { demo?.forEach(clearTimeout); demo = []; };
+  range.addEventListener('input', () => { stopDemo(); moveTo(Number(range.value)); });
+  range.addEventListener('pointerdown', stopDemo);
+  // One short sweep the first time the slider is seen, to show it can be dragged.
+  new IntersectionObserver(([en], o) => {
+    if (!en.isIntersecting) return;
+    o.disconnect();
+    if (reduced.matches || demo) return;
+    demo = [[300, 68], [1100, 34], [1900, 50]].map(([t, v]) => setTimeout(() => { range.value = v; moveTo(v); }, t));
+  }, { threshold: 0.6 }).observe(ba);
+  if (C.beforeImage) {
+    before.src = C.beforeImage;
+    ba.classList.add('has-real-before');
+    $('#ba-note').hidden = true;
+  } else {
+    before.src = after.src;
+    after.srcset && (before.srcset = after.srcset, before.sizes = after.sizes);
+  }
+  before.addEventListener('error', () => ba.classList.add('is-broken'));
+
+  const canvas = $('.ba__swirls');
+  function drawSwirls() {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || C.beforeImage) return;
+    canvas.width = w; canvas.height = h;
+    const g = canvas.getContext('2d');
+    let seed = 7;
+    const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    g.lineWidth = 0.7;
+    [[0.28, 0.4], [0.62, 0.55], [0.45, 0.75], [0.8, 0.28]].forEach(([cx, cy]) => {
+      for (let i = 0; i < 190; i++) {
+        const r = 6 + rnd() * w * 0.2, a = rnd() * Math.PI * 2;
+        g.strokeStyle = `rgba(235,232,225,${0.05 + rnd() * 0.17 * (1 - r / (w * 0.25))})`;
+        g.beginPath();
+        g.arc(cx * w + (rnd() - .5) * 30, cy * h + (rnd() - .5) * 30, r, a, a + 0.25 + rnd() * 0.9);
+        g.stroke();
+      }
+    });
+  }
+  new ResizeObserver(drawSwirls).observe(ba);
+
+  /* ---------- estimator + booking options ---------- */
+  const form = $('#form');
+  const choice = { car: 'sedan', service: 'correction' };
+  function radios(box, name, data, label) {
+    box.innerHTML = Object.entries(data).map(([k, v]) =>
+      `<label><input type="radio" name="${name}" value="${k}" ${choice[name === 'est-car' ? 'car' : 'service'] === k ? 'checked' : ''}><span>${label(v)}</span></label>`).join('');
+  }
+  radios($('#est-cars'), 'est-car', C.vehicles, v => `<b lang="en">${v.en}</b>`);
+  radios($('#est-services'), 'est-service', C.services, v => `<b lang="en">${v.en}</b><small lang="ar" dir="rtl">${v.ar}</small>`);
+  Object.entries(C.vehicles).forEach(([k, v]) => form.car.add(new Option(`${v.ar} (${v.en})`, k)));
+
+  const priceEl = $('#est-price');
+  const fmt = n => n.toLocaleString('en-US');
+  let shown = 0, raf;
+  function quote() {
+    const s = C.services[choice.service], target = s.price[choice.car];
+    $('#est-selection').textContent = `${C.vehicles[choice.car].en}, ${s.en}`;
+    $('#est-currency').textContent = C.currency;
+    cancelAnimationFrame(raf);
+    priceEl.setAttribute('data-value', target);
+    if (reduced.matches) { shown = target; priceEl.textContent = fmt(target); return; }
+    const from = shown, t0 = performance.now();
+    const step = t => {
+      const p = Math.min(1, Math.max(0, (t - t0) / 450));
+      shown = Math.round(from + (target - from) * (1 - Math.pow(1 - p, 3)));
+      priceEl.textContent = fmt(shown);
+      if (p < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  }
+  $('#estimate').addEventListener('change', e => {
+    if (e.target.name === 'est-car') choice.car = e.target.value;
+    if (e.target.name === 'est-service') choice.service = e.target.value;
+    quote();
+  });
+  quote();
+  $('#est-book').addEventListener('click', () => { setField('car', choice.car); setField('service', choice.service); });
+  $$('[data-book]').forEach(a => a.addEventListener('click', () => setField('service', a.dataset.book)));
+
+  /* ---------- booking form ---------- */
+  const pad = n => String(n).padStart(2, '0');
+  const today = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
+  form.date.min = today();
+  const latin = s => s.replace(/[٠-٩]/g, d => d.charCodeAt(0) - 1632).replace(/[۰-۹]/g, d => d.charCodeAt(0) - 1776);
+  const rules = {
+    name:    v => v.length >= 2 ? '' : 'اكتب الاسم (حرفان على الأقل).',
+    phone:   v => /^\+?\d{8,15}$/.test(latin(v).replace(/[\s()-]/g, '')) ? '' : 'اكتب رقم هاتف صحيحا من 8 إلى 15 رقما.',
+    car:     v => v ? '' : 'اختر نوع السيارة.',
+    model:   v => v.length >= 2 ? '' : 'اكتب موديل السيارة.',
+    service: v => v ? '' : 'اختر الخدمة المطلوبة.',
+    date:    v => !v ? 'اختر التاريخ المفضل.' : v < today() ? 'اختر تاريخا من اليوم فصاعدا.' : ''
+  };
+  function check(name) {
+    const el = form.elements[name], msg = rules[name](el.value.trim());
+    const field = el.closest('.field');
+    $('#e-' + name).textContent = msg;
+    el.setAttribute('aria-invalid', String(!!msg));
+    msg ? el.setAttribute('aria-describedby', 'e-' + name) : el.removeAttribute('aria-describedby');
+    field.classList.toggle('is-invalid', !!msg);
+    field.classList.toggle('is-valid', !msg);
+    return !msg;
+  }
+  const touched = name => form.elements[name].closest('.field').matches('.is-valid, .is-invalid');
+  function setField(name, value) {
+    resetDone();
+    form.elements[name].value = value;
+    if (touched(name)) check(name);
+  }
+  const status = $('#form-status'), send = $('.form__send'), done = $('#done');
+  function label(text) { $$('.btn__label > span', send).forEach(s => { s.textContent = text; }); }
+  let busy;
+  function resetDone() {
+    clearTimeout(busy);
+    send.classList.remove('is-busy'); send.removeAttribute('aria-disabled'); label('إرسال عبر واتساب');
+    form.classList.remove('is-done'); done.hidden = true;
+  }
+  form.addEventListener('input', e => {
+    const n = e.target.name;
+    if (rules[n] && touched(n)) check(n);
+    if (!$('[aria-invalid=true]', form)) status.textContent = '';
+  });
+  form.addEventListener('change', e => { if (rules[e.target.name]) check(e.target.name); });
+  form.addEventListener('focusout', e => { const n = e.target.name; if (rules[n] && e.target.value.trim()) check(n); });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (send.classList.contains('is-busy')) return;
+    const bad = Object.keys(rules).filter(n => !check(n));
+    if (bad.length) { status.textContent = `راجع الحقول المحددة (${bad.length}).`; form.elements[bad[0]].focus(); return; }
+    status.textContent = '';
+    const v = n => form.elements[n].value.trim();
+    const car = C.vehicles[v('car')], svc = C.services[v('service')];
+    const message = [
+      '*طلب حجز — VANTA*', '',
+      `الاسم: ${v('name')}`,
+      `الهاتف: ${latin(v('phone'))}`,
+      `نوع السيارة: ${car.ar} (${car.en})`,
+      `الموديل: ${v('model')}`,
+      `الخدمة: ${svc.ar} (${svc.en})`,
+      `التاريخ المفضل: ${v('date')}`,
+      `ملاحظات: ${v('notes') || 'لا يوجد'}`, '',
+      `السعر التقديري: يبدأ من ${fmt(svc.price[v('car')])} ${C.currency} (قبل المعاينة)`
+    ].join('\n');
+    const url = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(message)}`;
+    // Opened inside the click itself so popup blockers allow it.
+    window.open(url, '_blank', 'noopener');
+    $('#done-open').href = url;
+    $('#done-msg').textContent = message;
+    send.classList.add('is-busy'); send.setAttribute('aria-disabled', 'true'); label('جاري تجهيز الرسالة');
+    busy = setTimeout(() => {
+      form.classList.add('is-done'); done.hidden = false;
+      $('#done-title').focus({ preventScroll: true });
+      done.scrollIntoView({ block: 'center', behavior: reduced.matches ? 'auto' : 'smooth' });
+    }, 700);
+  });
+  $('#done-edit').addEventListener('click', () => { resetDone(); form.elements.name.focus(); });
+  $('#done-copy').addEventListener('click', async e => {
+    const b = e.currentTarget;
+    try { await navigator.clipboard.writeText($('#done-msg').textContent); b.textContent = 'تم النسخ'; }
+    catch (err) {
+      getSelection().selectAllChildren($('#done-msg'));
+      b.textContent = 'حدد النص وانسخه';
+    }
+    setTimeout(() => { b.textContent = 'نسخ الرسالة'; }, 2400);
+  });
+
+  /* ---------- testimonials ---------- */
+  const voices = $$('.voice');
+  let voice = 0;
+  $$('[data-voice]').forEach(b => b.addEventListener('click', () => {
+    voice = (voice + Number(b.dataset.voice) + voices.length) % voices.length;
+    voices.forEach((v, i) => { v.inert = i !== voice; v.classList.toggle('is-active', i === voice); });
+    $('#voice-count').textContent = `${voice + 1} / ${voices.length}`;
+  }));
+
+  /* ---------- lightbox ---------- */
+  const box = $('#lightbox'), lbImg = $('#lb-img'), shots = $$('.shot');
+  let index = 0, startX = null;
+  function show(i) {
+    index = (i + shots.length) % shots.length;
+    const img = $('img', shots[index]);
+    lbImg.classList.remove('is-loaded', 'is-missing');
+    lbImg.alt = img.alt;
+    lbImg.src = img.src.replace(/([?&])w=\d+/, '$1w=2200');
+    $('#lb-cap').textContent = shots[index].dataset.caption;
+    $('#lb-count').textContent = `${index + 1} / ${shots.length}`;
+  }
+  lbImg.addEventListener('load', () => lbImg.classList.add('is-loaded'));
+  lbImg.addEventListener('error', () => { lbImg.classList.add('is-missing'); $('#lb-cap').textContent = 'تعذر تحميل الصورة. تحقق من الاتصال.'; });
+  shots.forEach((s, i) => s.addEventListener('click', () => { show(i); box.showModal(); root.classList.add('locked'); }));
+  let closing = false;
+  function closeBox() {
+    if (closing) return;
+    if (reduced.matches) return box.close();
+    closing = true;
+    box.classList.add('is-closing');
+    setTimeout(() => { box.classList.remove('is-closing'); closing = false; box.close(); }, 280);
+  }
+  box.addEventListener('cancel', e => { e.preventDefault(); closeBox(); });
+  box.addEventListener('close', () => { root.classList.remove('locked'); shots[index].focus({ preventScroll: true }); });
+  box.addEventListener('click', e => {
+    const act = e.target.closest('[data-lb]')?.dataset.lb;
+    if (act === 'close' || e.target === box) closeBox();
+    else if (act) show(index + Number(act));
+  });
+  box.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') show(index + 1);
+    if (e.key === 'ArrowLeft') show(index - 1);
+  });
+  box.addEventListener('pointerdown', e => { startX = e.clientX; });
+  box.addEventListener('pointerup', e => {
+    if (startX !== null && Math.abs(e.clientX - startX) > 60) show(index + (e.clientX < startX ? 1 : -1));
+    startX = null;
+  });
+})();
+</script>
+</body>
+</html>
